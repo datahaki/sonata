@@ -11,6 +11,7 @@ import java.util.NavigableSet;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
+import ch.alpine.bridge.col.HuePalette;
 import ch.alpine.bridge.math.SI;
 import ch.alpine.midkit.VoiceGroup;
 import ch.alpine.sonata.Attributes;
@@ -34,7 +35,6 @@ import ch.alpine.sonata.tri.TriadFormat;
 import ch.alpine.sonata.utl.FiguredTones;
 import ch.alpine.sonata.xml.XmlNote;
 import ch.alpine.sonata.xml.XmlSize;
-import sys.col.HuePalette;
 import sys.mat.IntRange;
 import sys.mat.IntegerMath;
 

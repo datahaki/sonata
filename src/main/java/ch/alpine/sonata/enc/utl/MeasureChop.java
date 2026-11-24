@@ -9,13 +9,13 @@ import java.util.Map.Entry;
 import java.util.NavigableSet;
 import java.util.Objects;
 
+import ch.alpine.bridge.col.HuePalette;
 import ch.alpine.sonata.Attributes;
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Torrent;
 import ch.alpine.sonata.Voice;
 import ch.alpine.sonata.xml.XmlBeam;
 import ch.alpine.sonata.xml.XmlNote;
-import sys.col.HuePalette;
 import sys.mat.IntRange;
 
 /** XML decomposition requires rest notes & ties, i.e. different from MultiVoiceRow */
