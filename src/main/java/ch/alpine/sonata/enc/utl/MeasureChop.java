@@ -9,11 +9,11 @@ import java.util.Map.Entry;
 import java.util.NavigableSet;
 import java.util.Objects;
 
-import ch.alpine.bridge.col.HuePalette;
 import ch.alpine.sonata.Attributes;
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Torrent;
 import ch.alpine.sonata.Voice;
+import ch.alpine.sonata.enc.Encodings;
 import ch.alpine.sonata.xml.XmlBeam;
 import ch.alpine.sonata.xml.XmlNote;
 import sys.mat.IntRange;
@@ -44,7 +44,7 @@ public class MeasureChop {
       Torrent torrent = myEntry.getValue();
       Attributes attributes = torrent.attributes;
       Color color = attributes.isAppended() //
-          ? HuePalette.LUMA.getColor(attributes.getIndex())
+          ? Encodings.LUMA.getColor(attributes.getIndex())
           : Color.GRAY; // darker()
       for (Note note : myEntry.getValue()) {
         list.addAll(noteDurations.getList(ticks, note, color));

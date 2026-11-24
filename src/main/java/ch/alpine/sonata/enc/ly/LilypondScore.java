@@ -11,7 +11,6 @@ import java.util.NavigableSet;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
-import ch.alpine.bridge.col.HuePalette;
 import ch.alpine.bridge.math.SI;
 import ch.alpine.midkit.VoiceGroup;
 import ch.alpine.sonata.Attributes;
@@ -22,6 +21,7 @@ import ch.alpine.sonata.Note;
 import ch.alpine.sonata.QuintenZirkel;
 import ch.alpine.sonata.Torrent;
 import ch.alpine.sonata.Voice;
+import ch.alpine.sonata.enc.Encodings;
 import ch.alpine.sonata.enc.api.StaffPartition;
 import ch.alpine.sonata.enc.utl.CoverageBundle;
 import ch.alpine.sonata.enc.utl.MeasureChop;
@@ -208,11 +208,11 @@ public class LilypondScore {
                 if (lilypondParam.color) {
                   // in the pdf colors come out bright, thus 'value' darker
                   {
-                    Color color = HuePalette.LUMA.getColor(attributes.getIndex(), 1, .8, 1);
+                    Color color = Encodings.LUMA.getColor(attributes.getIndex(), 1, .8, 1);
                     writeln("\n    \\override Voice.NoteHead #'color = " + LilypondConstants.rgbColor(color));
                   }
                   {
-                    Color color = HuePalette.LUMA.getColor(attributes.getIndex(), 1, .7, 1);
+                    Color color = Encodings.LUMA.getColor(attributes.getIndex(), 1, .7, 1);
                     writeln("    \\override Voice.Stem #'color = " + LilypondConstants.rgbColor(color));
                   }
                   // {

@@ -6,11 +6,16 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
 
+import ch.alpine.bridge.col.HuePalette;
+import ch.alpine.tensor.col.ColorDataLists;
 import ch.alpine.tensor.ext.PathName;
 
 public enum Encodings {
   INSTANCE;
 
+  /** luma */
+  public static final HuePalette LUMA = HuePalette.of(ColorDataLists._250.cyclic());
+  // ---
   private final Map<String, Encoding> map = new HashMap<>();
 
   Encodings() {
