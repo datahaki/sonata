@@ -43,7 +43,7 @@ public class Torrent extends Melody {
         torrent.list.add(new Note(note.tone(), Math.min(note.ticks(), end - ticks)));
       ticks += note.ticks();
     }
-    // if (myTorrent.myList.isEmpty()) // TODO NOTATION this is used for fugal plugin
+    // if (myTorrent.myList.isEmpty()) // TODO this is used for fugal plugin
     // new RuntimeException("torrent clone empty").printStackTrace();
     return torrent;
   }

@@ -216,7 +216,7 @@ public class ScoreArray implements Comparable<ScoreArray> {
         else
           count += myPitch[voice][ticks] == null || myPitch[voice][ticks].isHits() ? 1 : 0; // previous was NOT pause and now there is a pause or another hit
       if (0 < count)
-        navigableSet.add(ticks); // TODO NOTATION can make more efficient!
+        navigableSet.add(ticks); // TODO can make more efficient!
     }
     return navigableSet;
   }
@@ -344,7 +344,7 @@ public class ScoreArray implements Comparable<ScoreArray> {
   }
 
   @Override
-  public int compareTo(ScoreArray scoreArray) { // TODO NOTATION extract function to sort tower
+  public int compareTo(ScoreArray scoreArray) { // TODO extract function to sort tower
     int ticks_max = Math.max(ticks_total, scoreArray.ticks_total);
     int voice_max = Math.max(voices(), scoreArray.voices());
     for (int ticks = 0; ticks < ticks_max; ++ticks)

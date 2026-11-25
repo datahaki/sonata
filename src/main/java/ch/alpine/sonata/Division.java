@@ -63,7 +63,7 @@ public class Division implements Serializable {
     int prev = iterator.next();
     while (iterator.hasNext()) {
       int next = iterator.next();
-      list.add(prev / next); // TODO NOTATION math
+      list.add(prev / next); // TODO math
       prev = next;
     }
     return list;

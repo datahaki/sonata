@@ -9,7 +9,7 @@ import ch.alpine.tensor.ext.Integers;
 /** for note constructors see also Scale
  * 
  * for comparison use NoteComparator */
-// TODO NOTATION make class immutable
+// TODO make class immutable
 public final class Note implements Serializable {
   private Tone tone;
   private int ticks; // duration

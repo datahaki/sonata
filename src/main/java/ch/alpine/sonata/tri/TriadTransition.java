@@ -9,7 +9,7 @@ import java.util.Set;
 
 import sys.mat.IntegerMath;
 
-// TODO NOTATION this class is a mess should be record
+// TODO this class is a mess should be record
 public class TriadTransition implements Serializable {
   private static final Set<TriadTransition> set = new LinkedHashSet<>();
   private static final Map<TriadTransition, TriadTransition> map = new HashMap<>();
