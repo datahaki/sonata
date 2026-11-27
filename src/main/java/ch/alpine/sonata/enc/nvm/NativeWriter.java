@@ -32,7 +32,7 @@ class NativeWriter {
       printWriter.println("Score.Atom=" + score.atom);
       printWriter.println("Score.Division=" + score.division);
       printWriter.println("Score.Period=" + score.period);
-      printWriter.println("Score.Bpm=" + SI.PER_MINUTE.magnitude(score.bpm));
+      printWriter.println("Score.Bpm=" + SI.PER_MINUTE.quantityMagnitude(score.bpm));
       int count = 0;
       for (Voice voice : score.voices) {
         String key = "Voice[" + count + "].";

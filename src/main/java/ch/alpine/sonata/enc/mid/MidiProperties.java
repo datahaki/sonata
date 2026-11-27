@@ -64,7 +64,7 @@ public class MidiProperties {
       // System.out.println(myScore.myDivision + " <-- out");
     }
     if (manager.containsKey(key_bpm))
-      score.bpm = SI.PER_MINUTE.quantity(manager.getFloat(key_bpm, SI.PER_MINUTE.floatValue(score.bpm)));
+      score.bpm = SI.PER_MINUTE.equipWithUnit(manager.getFloat(key_bpm, SI.PER_MINUTE.floatValue(score.bpm)));
   }
 
   private void log(String string) {

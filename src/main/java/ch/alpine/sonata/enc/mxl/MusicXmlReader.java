@@ -282,7 +282,7 @@ public class MusicXmlReader extends XmlReader {
         int end = group.indexOf("\"", beg);
         try {
           String string = group.substring(beg, end);
-          myTempo.set(SI.PER_MINUTE.quantity(Scalars.fromString(string)));
+          myTempo.set(SI.PER_MINUTE.equipWithUnit(Scalars.fromString(string)));
         } catch (Exception exception) {
           myScore.appendText(ticks, "tempo " + group.substring(beg, end), true);
           // System.out.println("tempo: " + myException.getMessage());

@@ -32,19 +32,19 @@ class NativeFormatTest {
   void testInstr() {
     Score score = ScoreIO.read(Unprotect.resourcePath("io/nvm/bwv0528_2.nvm"));
     ExactScalarQ.require(score.bpm);
-    assertEquals(score.bpm, SI.PER_MINUTE.quantity(99));
+    assertEquals(score.bpm, SI.PER_MINUTE.equipWithUnit(99));
     assertEquals(score.voices.get(0).midiInstrument, MidiInstrument.GRAND_PIANO);
     score.voices.get(0).midiInstrument = MidiInstrument.VIOLIN;
     score.voices.get(1).midiInstrument = MidiInstrument.TRUMPET;
     score.voices.get(2).midiInstrument = MidiInstrument.NYLON_GUITAR;
     Path file = tempDir.resolve("test.nvm");
-    score.bpm = SI.PER_MINUTE.quantity(117);
+    score.bpm = SI.PER_MINUTE.equipWithUnit(117);
     ScoreIO.write(file, score);
     Score score2 = ScoreIO.read(file);
     assertEquals(score2.voices.get(0).midiInstrument, MidiInstrument.VIOLIN);
     assertEquals(score2.voices.get(1).midiInstrument, MidiInstrument.TRUMPET);
     assertEquals(score2.voices.get(2).midiInstrument, MidiInstrument.NYLON_GUITAR);
     ExactScalarQ.require(score2.bpm);
-    assertEquals(score2.bpm, SI.PER_MINUTE.quantity(117));
+    assertEquals(score2.bpm, SI.PER_MINUTE.equipWithUnit(117));
   }
 }

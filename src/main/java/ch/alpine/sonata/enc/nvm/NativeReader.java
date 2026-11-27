@@ -52,7 +52,7 @@ public class NativeReader {
     score.division = new Division(manager.getListInteger("Score.Division", Division.FALLBACK.getList()));
     score.period = manager.getInteger("Score.Period", score.period);
     try {
-      score.bpm = SI.PER_MINUTE.quantity(Scalars.fromString(manager.getString("Score.Bpm", SI.PER_MINUTE.magnitude(score.bpm).toString())));
+      score.bpm = SI.PER_MINUTE.equipWithUnit(Scalars.fromString(manager.getString("Score.Bpm", SI.PER_MINUTE.quantityMagnitude(score.bpm).toString())));
     } catch (Exception exception) {
       System.err.println("tempo bpm ignored");
     }

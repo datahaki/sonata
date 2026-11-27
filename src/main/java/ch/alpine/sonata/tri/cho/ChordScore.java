@@ -118,7 +118,7 @@ public abstract class ChordScore {
   // ---
   // TODO TPF move function?
   public static Score testScale(ChordScore chordScore, int velocity) {
-    chordScore.setBpm(SI.PER_MINUTE.quantity(120));
+    chordScore.setBpm(SI.PER_MINUTE.equipWithUnit(120));
     List<Natur> list = new LinkedList<>();
     list.addAll(KeySignature.fromType(0).diatonicScale().map().keySet());
     list.addAll(KeySignature.fromType(3).diatonicScale().map().keySet());
@@ -138,7 +138,7 @@ public abstract class ChordScore {
   public static Score testChord(ChordScore chordScore, int velocity) {
     for (int c0 : IntRange.positive(60 + 12 + 1))
       chordScore.put(c0, 1, Triad.major(Natur.fromPitch(c0)).set(), velocity);
-    chordScore.setBpm(SI.PER_MINUTE.quantity(80));
+    chordScore.setBpm(SI.PER_MINUTE.equipWithUnit(80));
     return chordScore.getScore();
   }
 }

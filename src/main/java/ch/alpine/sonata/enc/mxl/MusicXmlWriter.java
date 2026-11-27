@@ -169,7 +169,7 @@ public class MusicXmlWriter extends XmlWriter {
               pop("time");
               writeln(XmlMeta.toClefString(myVoice.clef));
               pop("attributes");
-              writeln("<sound tempo=\"" + SI.PER_MINUTE.magnitude(score.bpm) + "\"/>");
+              writeln("<sound tempo=\"" + SI.PER_MINUTE.quantityMagnitude(score.bpm) + "\"/>");
             }
           }
           // BEGIN: all voices in measure

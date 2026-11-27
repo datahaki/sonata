@@ -221,7 +221,7 @@ public class KernFormat implements ImportScoreFormat, //
     if (0 < entry.orElseThrow())
       Timeshift.by(score, measure - entry.orElseThrow());
     score.bpm = 1 == bpms.size() //
-        ? SI.PER_MINUTE.quantity(bpms.iterator().next())
+        ? SI.PER_MINUTE.equipWithUnit(bpms.iterator().next())
         : null;
     if (type.isPresent())
       score.keySignature = KeySignature.fromType(type.orElseThrow());

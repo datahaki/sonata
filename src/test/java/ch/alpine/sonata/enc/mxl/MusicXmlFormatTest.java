@@ -34,7 +34,7 @@ class MusicXmlFormatTest {
   static void _checkTest01(Score score) {
     assertEquals(score.quarter, 1);
     assertEquals(score.title, "MyTitle");
-    assertEquals(ExactScalarQ.require(score.bpm), SI.PER_MINUTE.quantity(100));
+    assertEquals(ExactScalarQ.require(score.bpm), SI.PER_MINUTE.equipWithUnit(100));
     assertEquals(score.voices.size(), 2);
     assertEquals(score.getMeter(), new Meter(3, 4));
     assertEquals(score.keySignature, KeySignature.A);

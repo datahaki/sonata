@@ -61,6 +61,6 @@ class ScoreIOTest {
     Score score = ScoreIO.read(file);
     assertEquals(score.voices(), 2);
     ExactScalarQ.require(score.bpm);
-    assertEquals(score.bpm, SI.PER_MINUTE.quantity(60));
+    assertEquals(score.bpm, SI.PER_MINUTE.equipWithUnit(60));
   }
 }

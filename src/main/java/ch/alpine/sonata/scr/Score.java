@@ -45,7 +45,7 @@ public class Score extends VoiceScore {
       RealScalar.of(24).reciprocal(), //
       RealScalar.of(16).reciprocal(), //
       RealScalar.of(8).reciprocal());
-  public static final Scalar bpm_fallback = SI.PER_MINUTE.quantity(100);
+  public static final Scalar bpm_fallback = SI.PER_MINUTE.equipWithUnit(100);
   // --- HEADER
   public String title = "untitled"; // Wohl-Temperirtes Clavier I - Fuga 01
   public String comment = ""; // bwv 847
@@ -108,7 +108,7 @@ public class Score extends VoiceScore {
   /** @param ticks
    * @return duration of ticks in seconds (depends on bpm and quarter) */
   public Scalar seconds(int ticks) {
-    return SI.SECONDS.convert(bpm.reciprocal().multiply(Rational.of(ticks, quarter)));
+    return SI.SECONDS.unitConvert(bpm.reciprocal().multiply(Rational.of(ticks, quarter)));
   }
 
   public Meter getMeter() {
