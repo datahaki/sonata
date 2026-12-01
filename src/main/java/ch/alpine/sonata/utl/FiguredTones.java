@@ -56,7 +56,8 @@ public class FiguredTones {
   public String getLilypondString(Figure figure) {
     Tone tone = getTone(figure);
     if (figure.number == 3)
-      return keySignature.diatonicScale().containsExact(tone.diatoneAlter()) ? figure.toString()
+      return keySignature.diatonicScale().containsExact(tone.diatoneAlter())
+          ? figure.toString()
           : "_" + lilypondFigureAbsoluteAccidentals[tone.diatoneAlter().alter().delta() + 2];
     // ---
     if (keySignature.diatonicScale().containsExact(tone.diatoneAlter()))

@@ -54,7 +54,8 @@ public enum Divisions {
   static List<Division> forMeter(int quarter, int measure, Ratio ratio) {
     Meter meter = Meter.of(ratio, quarter, measure); // in order to standardize input
     List<Division> list = all(measure).stream().collect(Collectors.toList());
-    return list.size() == 1 ? list
+    return list.size() == 1
+        ? list
         : list.stream() //
             .filter(division -> Meter.of(quarter, division).equals(meter)) //
             .collect(Collectors.toList());
