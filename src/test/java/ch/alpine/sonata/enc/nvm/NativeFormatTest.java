@@ -4,12 +4,15 @@ package ch.alpine.sonata.enc.nvm;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import java.nio.file.Path;
+import java.util.NavigableMap;
+import java.util.Set;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
 import ch.alpine.bridge.math.SI;
 import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.sonata.Torrent;
 import ch.alpine.sonata.enc.ScoreIO;
 import ch.alpine.sonata.scr.Score;
 import ch.alpine.tensor.Unprotect;
@@ -26,6 +29,8 @@ class NativeFormatTest {
     Score score = ScoreIO.read(file);
     assertEquals(score.voices(), 3);
     Serialization.copy(score);
+    NavigableMap<Integer, Torrent> navigableMap = score.voices.get(0).navigableMap;
+    assertEquals(navigableMap.keySet(), Set.of(0, 50, 362, 482, 654));
   }
 
   @Test

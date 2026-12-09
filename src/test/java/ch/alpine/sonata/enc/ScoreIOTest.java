@@ -36,6 +36,7 @@ class ScoreIOTest {
 
   @Test
   void testSt2() {
+    // TODO this prints out some stuff
     Path file = Unprotect.resourcePath("io/st2/twv41a5a_2.st2");
     Score score = ScoreIO.read(file);
     assertEquals(score.voices(), 2);
@@ -43,6 +44,7 @@ class ScoreIOTest {
 
   @Test
   void testKrn1() {
+    // TODO this prints something
     Path file = Unprotect.resourcePath("io/krn/alv01_05.krn");
     Score score = ScoreIO.read(file);
     assertEquals(score.voices(), 3);
@@ -57,6 +59,7 @@ class ScoreIOTest {
 
   @Test
   void testMidi() {
+    // TODO this prints something
     Path file = Unprotect.resourcePath("io/mid/bwv1087_01.mid");
     Score score = ScoreIO.read(file);
     assertEquals(score.voices(), 2);
