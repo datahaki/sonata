@@ -6,7 +6,7 @@ import java.util.List;
 import java.util.Objects;
 
 import ch.alpine.tensor.RealScalar;
-import ch.alpine.tensor.sca.Round;
+import ch.alpine.tensor.io.DecimalForm;
 import sys.mat.IntRange;
 
 public enum LilypondConstants {
@@ -38,7 +38,7 @@ public enum LilypondConstants {
     StringBuilder stringBuilder = new StringBuilder("#(rgb-color");
     for (int c0 : IntRange.positive(3)) {
       stringBuilder.append(" ");
-      stringBuilder.append(Round._3.apply(RealScalar.of(myFloat[c0])));
+      stringBuilder.append(DecimalForm._3.apply(RealScalar.of(myFloat[c0])));
     }
     stringBuilder.append(")");
     return stringBuilder.toString();
