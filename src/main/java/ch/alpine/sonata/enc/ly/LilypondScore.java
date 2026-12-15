@@ -36,7 +36,6 @@ import ch.alpine.sonata.utl.FiguredTones;
 import ch.alpine.sonata.xml.XmlNote;
 import ch.alpine.sonata.xml.XmlSize;
 import sys.mat.IntRange;
-import sys.mat.IntegerMath;
 
 public class LilypondScore {
   public final Score myScore;
@@ -107,7 +106,7 @@ public class LilypondScore {
       total = Math.max(total, score.text.lastKey());
     // ---
     if (!lilypondParam.partial)
-      total = IntegerMath.ceilDiv(total, measure) * measure; // round up
+      total = Math.ceilDiv(total, measure) * measure; // round up
     // ---
     final MeasureChop measureChop = new MeasureChop(xmlDurationMap, xmlDurationMap);
     // BEGIN: chord names
