@@ -8,11 +8,11 @@ import ch.alpine.tensor.ext.PathName;
 
 public enum MidiListings {
   ;
-  /** @param file
+  /** @param path
    * @throws Exception when file is not valid MIDI format */
-  public static Path defaultExport(Path file) throws Exception {
-    Path myListFile = PathName.of(file).withExtension("listing.txt");
-    MidiListing.of(file).exportTo(myListFile);
+  public static Path defaultExport(Path path) throws Exception {
+    Path myListFile = PathName.of(path).withExtension("listing.txt");
+    MidiListing.of(path).exportTo(myListFile);
     return myListFile;
   }
 

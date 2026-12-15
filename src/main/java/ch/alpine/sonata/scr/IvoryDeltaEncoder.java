@@ -4,7 +4,7 @@ package ch.alpine.sonata.scr;
 import ch.alpine.sonata.IvoryFlow;
 import ch.alpine.sonata.Note;
 
-public enum IvoryDeltaEncoder {
+enum IvoryDeltaEncoder {
   ;
   public static int encodeJump(Note prev, Note note) {
     int delta = encodeJumpExact(prev, note); // myPrev.myIvory.ivory - myNote.myIvory.ivory;

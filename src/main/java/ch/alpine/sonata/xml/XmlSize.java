@@ -40,11 +40,7 @@ public class XmlSize implements Serializable {
   }
 
   public XmlSize copy() {
-    try {
-      return Serialization.copy(this);
-    } catch (Exception exception) {
-      throw new RuntimeException(exception);
-    }
+    return Serialization.copy(this);
   }
 
   @Override

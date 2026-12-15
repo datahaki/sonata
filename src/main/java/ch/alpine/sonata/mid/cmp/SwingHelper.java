@@ -5,7 +5,7 @@ import java.util.Collection;
 
 import sys.mat.IntegerMath;
 
-public class SwingHelper {
+class SwingHelper {
   final int mod;
   final int range;
 

@@ -1,5 +1,5 @@
 // code by jph
-package ch.alpine.sonata.io;
+package ch.alpine.sonata.enc;
 
 import java.util.StringTokenizer;
 

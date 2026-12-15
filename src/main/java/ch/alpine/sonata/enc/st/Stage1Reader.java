@@ -10,7 +10,7 @@ import java.util.SortedMap;
 import java.util.StringTokenizer;
 
 import ch.alpine.sonata.Note;
-import ch.alpine.sonata.io.MusedataNoteFormat;
+import ch.alpine.sonata.enc.MusedataNoteFormat;
 import ch.alpine.sonata.scr.Score;
 import ch.alpine.sonata.scr.ScoreBuffer;
 import sys.mat.IntRange;

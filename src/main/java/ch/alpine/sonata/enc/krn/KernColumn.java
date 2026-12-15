@@ -8,7 +8,6 @@ import java.util.SortedSet;
 import java.util.TreeSet;
 
 import ch.alpine.sonata.Note;
-import ch.alpine.sonata.io.KernNoteFormat;
 import ch.alpine.sonata.scr.ScoreBuffer;
 import sys.dat.UniqueValue;
 

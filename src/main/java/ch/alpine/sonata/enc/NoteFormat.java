@@ -1,5 +1,5 @@
 // code by jph
-package ch.alpine.sonata.io;
+package ch.alpine.sonata.enc;
 
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Tone;

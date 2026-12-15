@@ -4,8 +4,8 @@ package ch.alpine.sonata.prj.bol;
 import java.util.NavigableMap;
 import java.util.TreeMap;
 
-public abstract class TicksProjection<Type> extends Projection {
-  public final NavigableMap<Integer, Type> navigableMap = new TreeMap<>();
+public abstract class TicksProjection<T> extends Projection {
+  public final NavigableMap<Integer, T> navigableMap = new TreeMap<>();
 
   @Override
   public final void update(ScoreImages scoreImages) {
@@ -40,7 +40,7 @@ public abstract class TicksProjection<Type> extends Projection {
    * 
    * @param myType
    * @return */
-  protected abstract boolean passValue(Type myType);
+  protected abstract boolean passValue(T myType);
 
   /** function only used for rendering
    * 

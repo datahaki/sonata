@@ -1,7 +1,7 @@
 // code by jph
-package sys.dat;
+package ch.alpine.sonata.enc.krn;
 
-public enum HtmlConversion {
+enum HtmlConversion {
   ;
   public static String removeHtml(String string) {
     string = string.replace("&Auml;", "Ae");

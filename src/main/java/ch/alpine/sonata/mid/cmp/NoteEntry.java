@@ -4,7 +4,7 @@ package ch.alpine.sonata.mid.cmp;
 import ch.alpine.bridge.midi.Midi;
 import ch.alpine.sonata.Note;
 
-public class NoteEntry {
+class NoteEntry {
   public final int prev_ticks;
   public final Note prev_note;
   /** modifiable */

@@ -238,10 +238,6 @@ public class Score extends VoiceScore {
   }
 
   public Score cloneScore() {
-    try {
-      return Serialization.copy(this);
-    } catch (Exception exception) {
-      throw new RuntimeException(exception);
-    }
+    return Serialization.copy(this);
   }
 }

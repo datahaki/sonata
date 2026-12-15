@@ -9,7 +9,7 @@ import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.io.DecimalForm;
 import sys.mat.IntRange;
 
-public enum LilypondConstants {
+enum LilypondConstants {
   ;
   public static String of(boolean value) {
     return value //

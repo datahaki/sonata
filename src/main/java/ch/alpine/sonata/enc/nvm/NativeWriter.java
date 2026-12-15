@@ -14,7 +14,7 @@ import ch.alpine.sonata.Ornament;
 import ch.alpine.sonata.ScoreEntry;
 import ch.alpine.sonata.Torrent;
 import ch.alpine.sonata.Voice;
-import ch.alpine.sonata.io.NativeNoteFormat;
+import ch.alpine.sonata.enc.NativeNoteFormat;
 import ch.alpine.sonata.scr.Score;
 import ch.alpine.sonata.tri.Triad;
 import sys.dat.Manager;

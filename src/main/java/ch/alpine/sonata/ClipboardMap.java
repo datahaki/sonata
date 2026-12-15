@@ -6,15 +6,15 @@ import java.util.Map;
 
 import sys.dat.MapOperations;
 
-public class ClipboardMap<Type> {
-  private final Map<Integer, Type> storage = new HashMap<>();
+public class ClipboardMap<T> {
+  private final Map<Integer, T> storage = new HashMap<>();
 
-  public void setContent(int beg, Map<Integer, Type> map) {
+  public void setContent(int beg, Map<Integer, T> map) {
     storage.clear();
     MapOperations.translate(map, -beg, storage);
   }
 
-  public void getContent(int beg, Map<Integer, Type> map) {
+  public void getContent(int beg, Map<Integer, T> map) {
     MapOperations.translate(storage, beg, map);
   }
 }

@@ -11,6 +11,8 @@ import ch.alpine.sonata.DiatoneAlter;
 import ch.alpine.sonata.Ivory;
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Tone;
+import ch.alpine.sonata.enc.MusedataNoteFormat;
+import ch.alpine.sonata.enc.NoteFormat;
 
 class MusedataNoteFormatTest {
   private static void _check(NoteFormat noteFormat) {

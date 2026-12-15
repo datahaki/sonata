@@ -1,5 +1,5 @@
 // code by jph
-package ch.alpine.sonata.io;
+package ch.alpine.sonata.enc.krn;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -7,11 +7,12 @@ import java.util.regex.Pattern;
 import ch.alpine.sonata.Diatone;
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Tone;
+import ch.alpine.sonata.enc.NoteFormat;
 import ch.alpine.tensor.Rational;
 import ch.alpine.tensor.Scalars;
 import sys.mat.IntRange;
 
-public class KernNoteFormat implements NoteFormat {
+class KernNoteFormat implements NoteFormat {
   private static final int CENTER_OCTAVE = 5;
   final int basis;
 

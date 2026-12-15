@@ -9,6 +9,8 @@ import org.junit.jupiter.api.Test;
 
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Tone;
+import ch.alpine.sonata.enc.NativeNoteFormat;
+import ch.alpine.sonata.enc.NoteFormat;
 
 class NoteFormatTest {
   private static void _check(NoteFormat noteFormat) {

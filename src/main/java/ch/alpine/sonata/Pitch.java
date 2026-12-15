@@ -7,7 +7,7 @@ import java.util.Objects;
 import java.util.stream.IntStream;
 
 /** immutable */
-public class Pitch implements Serializable {
+public final class Pitch implements Serializable {
   private static final int MAX = 128;
   private static final List<Pitch> array0 = IntStream.range(0, MAX).mapToObj(pitch -> new Pitch(pitch, false)).toList();
   private static final List<Pitch> array1 = IntStream.range(0, MAX).mapToObj(pitch -> new Pitch(pitch, true)).toList();

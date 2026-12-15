@@ -17,8 +17,8 @@
 	<dependencies>
 		<dependency>
 			<groupId>io.github.datahaki</groupId>
-			<artifactId>midkit</artifactId>
-			<version>0.0.1</version>
+			<artifactId>bridge</artifactId>
+			<version>0.3.6</version>
 		</dependency>
 		
 		<dependency>
