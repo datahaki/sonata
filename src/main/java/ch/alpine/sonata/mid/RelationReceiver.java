@@ -1,7 +1,7 @@
 // code by jph
 package ch.alpine.sonata.mid;
 
-import ch.alpine.midkit.rec.MidiMessageReceiver;
+import ch.alpine.bridge.midi.rec.MidiMessageReceiver;
 import ch.alpine.sonata.Relation;
 
 /** forwards midi events as relations */

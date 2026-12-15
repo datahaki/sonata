@@ -19,7 +19,7 @@ import java.util.regex.Pattern;
 
 import ch.alpine.bridge.lang.EnumValue;
 import ch.alpine.bridge.math.SI;
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Alter;
 import ch.alpine.sonata.Clef;
 import ch.alpine.sonata.Diatone;
@@ -48,7 +48,7 @@ import ch.alpine.tensor.Scalars;
 import ch.alpine.tensor.Tensors;
 import sys.dat.MapOperations;
 import sys.dat.UniqueValue;
-import sys.io.XmlReader;
+import sys.dat.XmlReader;
 import sys.mat.IntRange;
 import sys.mat.IntegerMath;
 import sys.mat.Ratio;

@@ -12,7 +12,7 @@ import java.util.Objects;
 import java.util.stream.Collectors;
 
 import ch.alpine.bridge.math.SI;
-import ch.alpine.midkit.VoiceGroup;
+import ch.alpine.bridge.midi.VoiceGroup;
 import ch.alpine.sonata.Attributes;
 import ch.alpine.sonata.Dynamic;
 import ch.alpine.sonata.FiguredBass;

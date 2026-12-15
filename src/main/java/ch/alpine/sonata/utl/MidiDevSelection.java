@@ -6,11 +6,11 @@ import java.util.function.Predicate;
 
 import javax.sound.midi.MidiDevice.Info;
 
+import ch.alpine.bridge.midi.MidiDevices;
+import ch.alpine.bridge.midi.get.MidiGetPredicate;
+import ch.alpine.bridge.midi.put.MidiPutPredicate;
 import ch.alpine.bridge.ref.ann.FieldSelectionCallback;
 import ch.alpine.bridge.ref.ann.ReflectionMarker;
-import ch.alpine.midkit.MidiDevices;
-import ch.alpine.midkit.get.MidiGetPredicate;
-import ch.alpine.midkit.put.MidiPutPredicate;
 
 @ReflectionMarker
 public class MidiDevSelection {

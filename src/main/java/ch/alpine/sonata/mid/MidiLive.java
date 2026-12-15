@@ -8,8 +8,8 @@ import java.util.stream.Stream;
 import javax.sound.midi.ShortMessage;
 import javax.sound.midi.SysexMessage;
 
-import ch.alpine.midkit.Midi;
-import ch.alpine.midkit.put.MidiPut;
+import ch.alpine.bridge.midi.Midi;
+import ch.alpine.bridge.midi.put.MidiPut;
 import ch.alpine.sonata.Joint;
 import ch.alpine.sonata.Link;
 import ch.alpine.sonata.Relation;

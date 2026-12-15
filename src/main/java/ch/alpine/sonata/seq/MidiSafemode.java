@@ -11,7 +11,7 @@ import javax.sound.midi.Sequence;
 import javax.sound.midi.ShortMessage;
 import javax.sound.midi.Track;
 
-import ch.alpine.midkit.Midi;
+import ch.alpine.bridge.midi.Midi;
 import ch.alpine.tensor.ext.PathName;
 import sys.mat.IntRange;
 

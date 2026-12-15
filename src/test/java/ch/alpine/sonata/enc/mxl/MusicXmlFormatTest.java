@@ -10,7 +10,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.io.TempDir;
 
 import ch.alpine.bridge.math.SI;
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Alter;
 import ch.alpine.sonata.Clef;
 import ch.alpine.sonata.Diatone;

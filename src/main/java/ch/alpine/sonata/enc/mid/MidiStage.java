@@ -21,8 +21,8 @@ import javax.sound.midi.ShortMessage;
 import javax.sound.midi.Track;
 
 import ch.alpine.bridge.lang.EnumValue;
-import ch.alpine.midkit.Midi;
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.Midi;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Divisions;
 import ch.alpine.sonata.KeySignature;
 import ch.alpine.sonata.Metric;

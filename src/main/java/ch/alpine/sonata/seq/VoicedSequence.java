@@ -8,7 +8,7 @@ import javax.sound.midi.MidiEvent;
 import javax.sound.midi.ShortMessage;
 import javax.sound.midi.Track;
 
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Note;
 import ch.alpine.sonata.Torrent;
 import ch.alpine.sonata.Voice;

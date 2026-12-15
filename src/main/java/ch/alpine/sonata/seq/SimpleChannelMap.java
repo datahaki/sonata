@@ -5,8 +5,8 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import ch.alpine.midkit.Midi;
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.Midi;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Voice;
 import ch.alpine.tensor.ext.Integers;
 import ch.alpine.tensor.ext.PackageTestAccess;

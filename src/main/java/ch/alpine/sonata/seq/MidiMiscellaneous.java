@@ -5,7 +5,7 @@ import java.nio.file.Path;
 
 import javax.sound.midi.Sequence;
 
-import ch.alpine.midkit.Midi;
+import ch.alpine.bridge.midi.Midi;
 import ch.alpine.sonata.scr.Score;
 
 public enum MidiMiscellaneous {

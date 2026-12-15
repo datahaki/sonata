@@ -5,7 +5,7 @@ import java.nio.file.Path;
 
 import javax.sound.midi.Sequence;
 
-import ch.alpine.midkit.Midi;
+import ch.alpine.bridge.midi.Midi;
 import ch.alpine.sonata.enc.api.ExportScoreFormat;
 import ch.alpine.sonata.enc.api.ImportScoreFormat;
 import ch.alpine.sonata.enc.ly.LilypondParam;

@@ -3,7 +3,7 @@ package ch.alpine.sonata.utl;
 
 import java.util.List;
 
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Clef;
 import ch.alpine.sonata.DodecatonicScale;
 import ch.alpine.sonata.Note;

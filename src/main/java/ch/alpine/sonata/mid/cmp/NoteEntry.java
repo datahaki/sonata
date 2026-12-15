@@ -1,7 +1,7 @@
 // code by jph
 package ch.alpine.sonata.mid.cmp;
 
-import ch.alpine.midkit.Midi;
+import ch.alpine.bridge.midi.Midi;
 import ch.alpine.sonata.Note;
 
 public class NoteEntry {

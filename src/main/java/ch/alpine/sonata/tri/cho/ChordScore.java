@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.Set;
 
 import ch.alpine.bridge.math.SI;
-import ch.alpine.midkit.MidiInstrument;
+import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.sonata.Attributes;
 import ch.alpine.sonata.Clef;
 import ch.alpine.sonata.Division;

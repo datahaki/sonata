@@ -29,8 +29,8 @@ import ch.alpine.sonata.tri.Triad;
 import ch.alpine.sonata.tri.TriadFormat;
 import ch.alpine.sonata.xml.XmlMeta;
 import ch.alpine.sonata.xml.XmlNote;
-import sys.io.XmlReader;
-import sys.io.XmlWriter;
+import sys.dat.XmlReader;
+import sys.dat.XmlWriter;
 import sys.mat.IntRange;
 
 /** implementation does NOT support: partial measures; in-between figured-bass */

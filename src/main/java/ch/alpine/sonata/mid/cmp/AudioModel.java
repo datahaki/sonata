@@ -10,7 +10,7 @@ import java.util.NavigableMap;
 import java.util.Objects;
 import java.util.function.BiFunction;
 
-import ch.alpine.midkit.Midi;
+import ch.alpine.bridge.midi.Midi;
 import ch.alpine.sonata.Diatone;
 import ch.alpine.sonata.DiatoneAlter;
 import ch.alpine.sonata.Dynamic;
