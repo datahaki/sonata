@@ -19,14 +19,15 @@ import ch.alpine.tensor.ext.ReadLine;
 public enum ManagerOp {
   ;
   public static List<String> lines(Path path) throws FileNotFoundException, IOException {
-    path.toFile().createNewFile();
-    try (InputStream inputStream = Files.newInputStream(path)) {
-      return ReadLine.of(inputStream) //
-          .filter(string -> string.startsWith("! ")) //
-          .map(string -> string.substring(2)) //
-          .map(String::trim) //
-          .collect(Collectors.toList());
-    }
+    if (Files.isRegularFile(path))
+      try (InputStream inputStream = Files.newInputStream(path)) {
+        return ReadLine.of(inputStream) //
+            .filter(string -> string.startsWith("! ")) //
+            .map(string -> string.substring(2)) //
+            .map(String::trim) //
+            .collect(Collectors.toList());
+      }
+    return List.of();
   }
 
   public static void manifest(List<String> list, Path path) throws FileNotFoundException, IOException {
