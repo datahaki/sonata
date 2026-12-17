@@ -106,9 +106,17 @@ public final class Joint implements Comparable<Joint>, Iterable<Relation> {
         .collect(Collectors.toList());
   }
 
-  public Set<Integer> getInteger0Set(Link myLink) {
+  public Set<Integer> pitchAfter12Set() {
     return list.stream() //
-        .filter(relation -> relation.link.equals(myLink)) //
+        .map(relation -> relation.pitchPost()) //
+        .filter(Objects::nonNull) //
+        .map(TpfStatics::mod12) //
+        .collect(Collectors.toSet());
+  }
+
+  public Set<Integer> getInteger0Set(Link link) {
+    return list.stream() //
+        .filter(relation -> relation.link.equals(link)) //
         .map(relation -> relation.integer0) //
         .collect(Collectors.toSet());
   }
@@ -165,5 +173,10 @@ public final class Joint implements Comparable<Joint>, Iterable<Relation> {
   @Override
   public int hashCode() {
     return hash;
+  }
+
+  @Override
+  public String toString() {
+    return list.toString();
   }
 }

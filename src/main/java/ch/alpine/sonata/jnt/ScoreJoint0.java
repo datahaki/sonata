@@ -13,9 +13,9 @@ public class ScoreJoint0 extends ScoreJoint {
     this(scoreArray, beg, end, IntRange.positive(scoreArray.voices()));
   }
 
-  public ScoreJoint0(ScoreArray scoreArray, int beg, int end, IntRange myIntRange) {
-    for (int ticks : scoreArray.getHits(beg, end, myIntRange))
-      navigableMap.put(ticks, new Joint(myIntRange.stream() //
+  public ScoreJoint0(ScoreArray scoreArray, int beg, int end, IntRange intRange) {
+    for (int ticks : scoreArray.getHits(beg, end, intRange))
+      navigableMap.put(ticks, new Joint(intRange.stream() //
           .mapToObj(voice -> scoreArray.getRelation0(voice, ticks))));
   }
 

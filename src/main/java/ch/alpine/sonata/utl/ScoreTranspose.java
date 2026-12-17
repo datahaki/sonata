@@ -9,6 +9,7 @@ import ch.alpine.sonata.Tone;
 import ch.alpine.sonata.scr.Score;
 
 /** Transpose */
+// TODO API is horrific
 public class ScoreTranspose {
   /** potentially unsafe since tones are not checked
    * 

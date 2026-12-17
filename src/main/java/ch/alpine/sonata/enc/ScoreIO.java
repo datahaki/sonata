@@ -9,30 +9,28 @@ import ch.alpine.tensor.ext.PathName;
 
 public enum ScoreIO {
   ;
-  public static Score read(Encoding encoding, Path file) {
+  public static Score read(Encoding encoding, Path path) {
     try {
-      Score score = encoding.getScore(file);
-      return score;
-    } catch (Exception exception) {
-      exception.printStackTrace();
+      return encoding.getScore(path);
+    } catch (Exception e) {
+      throw new RuntimeException(e);
     }
-    throw new RuntimeException("fail to import " + file);
   }
 
-  public static Score read(Path file) {
-    return read(Encodings.INSTANCE.getEncoding(file).orElseThrow(), file);
+  public static Score read(Path path) {
+    return read(Encodings.INSTANCE.getEncoding(path).orElseThrow(), path);
   }
 
   // ---
-  /** @param file extension determines {@link Encoding}
+  /** @param path extension determines {@link Encoding}
    * @param score
    * @param exportOptions */
-  public static Path write(Path file, Score score, LilypondParam exportOptions) {
-    return write(Encodings.INSTANCE.getEncoding(file).orElseThrow(), file.getParent(), PathName.of(file).title(), score, exportOptions);
+  public static Path write(Path path, Score score, LilypondParam exportOptions) {
+    return write(Encodings.INSTANCE.getEncoding(path).orElseThrow(), path.getParent(), PathName.of(path).title(), score, exportOptions);
   }
 
-  public static Path write(Path file, Score score) {
-    return write(Encodings.INSTANCE.getEncoding(file).orElseThrow(), file.getParent(), PathName.of(file).title(), score, null);
+  public static Path write(Path path, Score score) {
+    return write(Encodings.INSTANCE.getEncoding(path).orElseThrow(), path.getParent(), PathName.of(path).title(), score, null);
   }
 
   public static Path write(Encoding encoding, Path directory, String title, Score score, Object object) {

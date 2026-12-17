@@ -18,8 +18,8 @@ import ch.alpine.sonata.Voice;
 import sys.mat.IntRange;
 
 public class ScoreJoint1 extends ScoreJoint {
-  public static ScoreJoint1 create(List<Voice> myVoices) {
-    return create(myVoices, 0, 0);
+  public static ScoreJoint1 create(List<Voice> voices) {
+    return create(voices, 0, 0);
   }
 
   /** produces reduced ScoreJoint

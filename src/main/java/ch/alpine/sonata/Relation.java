@@ -47,10 +47,11 @@ public class Relation implements Comparable<Relation> {
   }
 
   // ---
+  // TODO in the long run this should be private
   public final Link link;
-  /** possibly null, or in interval [ -64:64 ) */
+  /** possibly null, or in interval [ 0:120 ) */
   public final Integer integer0;
-  /** possibly null, or in interval [ -64:64 ) */
+  /** possibly null, or in interval [ -120:120 ) */
   public final Integer integer1;
 
   /** only called during static initialization
