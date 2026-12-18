@@ -5,10 +5,10 @@ import java.nio.file.Path;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.HomeDirectory;
 import ch.alpine.sonata.enc.ScoreIO;
 import ch.alpine.sonata.scr.Score;
 import ch.alpine.tensor.Unprotect;
-import ch.alpine.tensor.ext.HomeDirectory;
 
 class TupletCacherTest {
   @Test

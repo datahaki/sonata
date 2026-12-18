@@ -9,6 +9,7 @@ import java.util.Set;
 
 import ch.alpine.bridge.math.SI;
 import ch.alpine.bridge.midi.MidiInstrument;
+import ch.alpine.extern.Integers;
 import ch.alpine.sonata.Attributes;
 import ch.alpine.sonata.Clef;
 import ch.alpine.sonata.Division;
@@ -21,7 +22,6 @@ import ch.alpine.sonata.scr.Score;
 import ch.alpine.sonata.scr.Scores;
 import ch.alpine.sonata.tri.Triad;
 import ch.alpine.tensor.Scalar;
-import ch.alpine.tensor.ext.Integers;
 import sys.mat.IntRange;
 
 public abstract class ChordScore {

@@ -10,7 +10,7 @@ import java.util.SortedMap;
 import java.util.SortedSet;
 import java.util.stream.IntStream;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 
 // TODO class make final
 // TODO rename to IntClip ?

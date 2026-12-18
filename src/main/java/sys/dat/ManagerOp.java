@@ -14,7 +14,7 @@ import java.util.List;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
 
-import ch.alpine.tensor.ext.ReadLine;
+import ch.alpine.extern.ReadLine;
 
 public enum ManagerOp {
   ;

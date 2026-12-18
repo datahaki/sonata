@@ -5,6 +5,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Objects;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.sonata.KeySignature;
 import ch.alpine.sonata.hrm.AmbienceEmitter;
 import ch.alpine.sonata.hrm.InstanceEmitter;
@@ -13,7 +14,6 @@ import ch.alpine.sonata.hrm.Theory;
 import ch.alpine.sonata.tri.Chord;
 import ch.alpine.sonata.tri.Triad;
 import ch.alpine.sonata.utl.ScoreNatur;
-import ch.alpine.tensor.ext.Integers;
 
 public class ScoreChords {
   public final Map<Chord, ChordCoverage> map = new HashMap<>();

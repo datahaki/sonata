@@ -8,8 +8,8 @@ import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 import java.util.zip.ZipOutputStream;
 
+import ch.alpine.extern.PathName;
 import ch.alpine.sonata.scr.Score;
-import ch.alpine.tensor.ext.PathName;
 
 /** information about content is contained in
  * META-INF/container.xml (if present)

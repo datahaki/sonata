@@ -4,10 +4,10 @@ package ch.alpine.sonata.xml;
 import java.io.Serializable;
 import java.util.List;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.tensor.Rational;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Scalar;
-import ch.alpine.tensor.ext.Serialization;
 import ch.alpine.tensor.io.MathematicaFormat;
 
 public class XmlSize implements Serializable {

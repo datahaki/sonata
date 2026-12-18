@@ -7,9 +7,9 @@ import java.util.Map;
 
 import ch.alpine.bridge.midi.Midi;
 import ch.alpine.bridge.midi.MidiInstrument;
+import ch.alpine.extern.Integers;
+import ch.alpine.extern.PackageTestAccess;
 import ch.alpine.sonata.Voice;
-import ch.alpine.tensor.ext.Integers;
-import ch.alpine.tensor.ext.PackageTestAccess;
 
 public class SimpleChannelMap {
   private final Map<MidiInstrument, Integer> map = new HashMap<>();

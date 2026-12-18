@@ -3,7 +3,7 @@ package sys.dat;
 
 import java.util.List;
 
-import ch.alpine.tensor.ext.Lists;
+import ch.alpine.extern.Lists;
 
 public enum TwoLists {
   ;

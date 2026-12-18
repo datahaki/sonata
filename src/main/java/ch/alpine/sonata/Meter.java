@@ -4,8 +4,8 @@ package ch.alpine.sonata;
 import java.io.Serializable;
 import java.util.List;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.tensor.Rational;
-import ch.alpine.tensor.ext.Integers;
 import sys.mat.Ratio;
 
 /** the denominator has to be of the form 2^n (requirement also in MIDI)

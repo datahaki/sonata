@@ -16,6 +16,7 @@ import javax.sound.midi.Sequence;
 import javax.sound.midi.ShortMessage;
 import javax.sound.midi.Track;
 
+import ch.alpine.extern.PathName;
 import ch.alpine.sonata.Joint;
 import ch.alpine.sonata.Link;
 import ch.alpine.sonata.Relation;
@@ -28,7 +29,6 @@ import ch.alpine.sonata.utl.Duplicates;
 import ch.alpine.sonata.utl.ScoreMerge;
 import ch.alpine.sonata.utl.Shuffler;
 import ch.alpine.sonata.utl.Stylist;
-import ch.alpine.tensor.ext.PathName;
 import sys.mat.IntRange;
 
 /** does not read lyrics */

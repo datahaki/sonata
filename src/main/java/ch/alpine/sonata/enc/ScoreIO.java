@@ -3,9 +3,9 @@ package ch.alpine.sonata.enc;
 
 import java.nio.file.Path;
 
+import ch.alpine.extern.PathName;
 import ch.alpine.sonata.enc.ly.LilypondParam;
 import ch.alpine.sonata.scr.Score;
-import ch.alpine.tensor.ext.PathName;
 
 public enum ScoreIO {
   ;

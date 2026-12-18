@@ -8,7 +8,7 @@ import java.util.Objects;
 import java.util.Set;
 import java.util.TreeSet;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 import sys.mat.IntRange;
 
 /** ScoreArray is an alternative representation of the voices in the score

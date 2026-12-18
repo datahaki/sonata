@@ -4,7 +4,7 @@ package ch.alpine.sonata.seq;
 import java.nio.file.Path;
 
 import ch.alpine.bridge.midi.MidiListing;
-import ch.alpine.tensor.ext.PathName;
+import ch.alpine.extern.PathName;
 
 public enum MidiListings {
   ;

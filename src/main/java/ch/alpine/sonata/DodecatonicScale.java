@@ -3,7 +3,7 @@ package ch.alpine.sonata;
 
 import java.util.Map;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 import sys.mat.IntRange;
 
 /** scale with complete {@link Natur} to {@link Tone} map */

@@ -11,6 +11,8 @@ import org.junit.jupiter.api.io.TempDir;
 
 import ch.alpine.bridge.math.SI;
 import ch.alpine.bridge.midi.MidiInstrument;
+import ch.alpine.extern.HomeDirectory;
+import ch.alpine.extern.Serialization;
 import ch.alpine.sonata.Alter;
 import ch.alpine.sonata.Clef;
 import ch.alpine.sonata.Diatone;
@@ -24,8 +26,6 @@ import ch.alpine.sonata.enc.ScoreIO;
 import ch.alpine.sonata.scr.Score;
 import ch.alpine.tensor.Unprotect;
 import ch.alpine.tensor.chq.ExactScalarQ;
-import ch.alpine.tensor.ext.HomeDirectory;
-import ch.alpine.tensor.ext.Serialization;
 
 class MusicXmlFormatTest {
   @TempDir

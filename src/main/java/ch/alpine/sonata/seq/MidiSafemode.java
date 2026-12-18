@@ -12,7 +12,7 @@ import javax.sound.midi.ShortMessage;
 import javax.sound.midi.Track;
 
 import ch.alpine.bridge.midi.Midi;
-import ch.alpine.tensor.ext.PathName;
+import ch.alpine.extern.PathName;
 import sys.mat.IntRange;
 
 public enum MidiSafemode {

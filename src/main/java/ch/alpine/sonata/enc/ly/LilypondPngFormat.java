@@ -7,10 +7,10 @@ import java.nio.file.Path;
 import java.util.Objects;
 import java.util.Optional;
 
+import ch.alpine.extern.PathName;
 import ch.alpine.sonata.enc.api.DiatonicPrecision;
 import ch.alpine.sonata.enc.api.ExportScoreFormat;
 import ch.alpine.sonata.scr.Score;
-import ch.alpine.tensor.ext.PathName;
 
 public final class LilypondPngFormat implements ExportScoreFormat, DiatonicPrecision {
   public static final LilypondLayout LAYOUT = LilypondLayout.png_default();

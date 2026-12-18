@@ -6,6 +6,7 @@ import java.nio.file.Path;
 import javax.sound.midi.Sequence;
 
 import ch.alpine.bridge.midi.Midi;
+import ch.alpine.extern.PathName;
 import ch.alpine.sonata.enc.api.ExportScoreFormat;
 import ch.alpine.sonata.enc.api.ImportScoreFormat;
 import ch.alpine.sonata.enc.ly.LilypondParam;
@@ -13,7 +14,6 @@ import ch.alpine.sonata.scr.Score;
 import ch.alpine.sonata.seq.MidiListings;
 import ch.alpine.sonata.seq.MidiSequence;
 import ch.alpine.sonata.seq.VoicedSequence;
-import ch.alpine.tensor.ext.PathName;
 
 /** Support for MIDI format type 1.
  * 

@@ -10,10 +10,10 @@ import org.junit.jupiter.api.io.TempDir;
 
 import ch.alpine.bridge.midi.MidiInstrument;
 import ch.alpine.bridge.midi.MidiListing;
+import ch.alpine.extern.HomeDirectory;
 import ch.alpine.sonata.enc.ScoreIO;
 import ch.alpine.sonata.scr.Score;
 import ch.alpine.tensor.Unprotect;
-import ch.alpine.tensor.ext.HomeDirectory;
 
 class MidiFormatTest {
   @TempDir

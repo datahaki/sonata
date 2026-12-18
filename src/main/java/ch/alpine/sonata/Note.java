@@ -4,7 +4,7 @@ package ch.alpine.sonata;
 import java.io.Serializable;
 import java.util.Objects;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 
 /** for note constructors see also Scale
  * 

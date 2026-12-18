@@ -5,8 +5,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.stream.Collectors;
 
+import ch.alpine.extern.PackageTestAccess;
 import ch.alpine.tensor.Scalars;
-import ch.alpine.tensor.ext.PackageTestAccess;
 import sys.mat.Ratio;
 
 public enum Divisions {

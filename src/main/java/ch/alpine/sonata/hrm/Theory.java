@@ -9,12 +9,12 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.stream.Collectors;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.sonata.Harmony;
 import ch.alpine.sonata.KeySignature;
 import ch.alpine.sonata.Natur;
 import ch.alpine.sonata.tri.Chord;
 import ch.alpine.sonata.tri.Triad;
-import ch.alpine.tensor.ext.Integers;
 
 /** chords other than covered by Theory are:
  * 

@@ -6,6 +6,7 @@ import java.nio.file.Path;
 import java.util.Arrays;
 import java.util.List;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.sonata.enc.api.DiatonicPrecision;
 import ch.alpine.sonata.enc.api.ExportScoreFormat;
 import ch.alpine.sonata.enc.api.ImportScoreFormat;
@@ -23,7 +24,6 @@ import ch.alpine.sonata.enc.nvm.NativeFormat;
 import ch.alpine.sonata.enc.st.Stage1Reader;
 import ch.alpine.sonata.enc.st.Stage2Reader;
 import ch.alpine.sonata.scr.Score;
-import ch.alpine.tensor.ext.Integers;
 
 // {Native=4453, MUSEDATA=123, STAGE1=1425, STAGE2=1423, MUSIC_MXL=148, MUSIC_XML=49, MIDI=96, KERN=472}
 public enum Encoding {

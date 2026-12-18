@@ -11,6 +11,7 @@ import java.util.TreeMap;
 import java.util.TreeSet;
 
 import ch.alpine.bridge.math.SI;
+import ch.alpine.extern.Serialization;
 import ch.alpine.sonata.Division;
 import ch.alpine.sonata.KeyMode;
 import ch.alpine.sonata.KeySignature;
@@ -29,7 +30,6 @@ import ch.alpine.tensor.Tensors;
 import ch.alpine.tensor.alg.Array;
 import ch.alpine.tensor.alg.Flatten;
 import ch.alpine.tensor.alg.VectorQ;
-import ch.alpine.tensor.ext.Serialization;
 import ch.alpine.tensor.io.StringScalarQ;
 import ch.alpine.tensor.red.Total;
 import ch.alpine.tensor.sca.Ceiling;

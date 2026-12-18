@@ -6,7 +6,7 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 
-import ch.alpine.tensor.ext.PackageTestAccess;
+import ch.alpine.extern.PackageTestAccess;
 
 public class DiatoneAlter implements Serializable {
   private static final List<DiatoneAlter> LIST = Arrays.stream(Diatone.values()) //

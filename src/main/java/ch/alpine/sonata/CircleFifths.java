@@ -6,7 +6,7 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 import sys.mat.IntRange;
 
 public enum CircleFifths {

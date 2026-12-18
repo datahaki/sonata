@@ -8,7 +8,7 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.stream.Collectors;
 
-import ch.alpine.tensor.ext.Serialization;
+import ch.alpine.extern.Serialization;
 import sys.dat.Manager;
 import sys.mat.IntRange;
 

@@ -13,8 +13,8 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.stream.Collectors;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.sonata.Natur;
-import ch.alpine.tensor.ext.Integers;
 
 /** 55 triads (55 = 12*4 + 3 + 4)
  * a triad consists of 3, or 4 pitches

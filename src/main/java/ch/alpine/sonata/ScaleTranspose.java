@@ -5,7 +5,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-import ch.alpine.tensor.ext.Int;
+import ch.alpine.extern.Int;
 
 public class ScaleTranspose {
   private final List<Tone> list;

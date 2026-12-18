@@ -4,7 +4,7 @@ package sys.mat;
 
 import java.util.Collection;
 
-import ch.alpine.tensor.ext.Integers;
+import ch.alpine.extern.Integers;
 
 public enum IntegerMath {
   ;

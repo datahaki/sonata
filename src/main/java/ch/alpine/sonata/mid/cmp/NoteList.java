@@ -7,8 +7,8 @@ import java.util.List;
 import java.util.NavigableSet;
 import java.util.TreeSet;
 
+import ch.alpine.extern.Integers;
 import ch.alpine.sonata.Note;
-import ch.alpine.tensor.ext.Integers;
 
 class NoteList implements Iterable<NoteEntry> {
   private List<NoteEntry> list = new LinkedList<>();

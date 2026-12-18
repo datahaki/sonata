@@ -7,8 +7,8 @@ import java.util.Map;
 import java.util.Optional;
 
 import ch.alpine.bridge.col.HuePalette;
+import ch.alpine.extern.PathName;
 import ch.alpine.tensor.col.ColorDataLists;
-import ch.alpine.tensor.ext.PathName;
 
 public enum Encodings {
   INSTANCE;
