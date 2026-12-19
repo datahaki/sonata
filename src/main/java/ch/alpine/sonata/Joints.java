@@ -13,19 +13,23 @@ public enum Joints {
 
   public static Tensor chroma(Joint joint) {
     Tensor tensor = Array.zeros(12);
-    joint.stream().filter(r -> !r.link.equals(Link.NADA)).forEach(r -> {
-      int index = Math.floorMod(r.pitchPost(), 12);
-      tensor.set(RealScalar.ONE, index);
-    });
+    joint.stream() //
+        .filter(relation -> !relation.link.equals(Link.NADA)) //
+        .forEach(relation -> {
+          int index = Math.floorMod(relation.pitchPost(), 12);
+          tensor.set(RealScalar.ONE, index);
+        });
     return tensor;
   }
 
-  public static Tensor oneHotLH(Joint joint) {
+  public static Tensor chromaLH(Joint joint) {
     Tensor tensor = Array.zeros(12 + 12);
-    joint.stream().filter(r -> !r.link.equals(Link.NADA)).forEach(r -> {
-      int index = Math.floorMod(r.pitchPost(), 12);
-      tensor.set(RealScalar.ONE, index + index + (SET.contains(r.link) ? 0 : 1));
-    });
+    joint.stream() //
+        .filter(relation -> !relation.link.equals(Link.NADA)) //
+        .forEach(relation -> {
+          int index = Math.floorMod(relation.pitchPost(), 12);
+          tensor.set(RealScalar.ONE, 2 * index + (SET.contains(relation.link) ? 1 : 0));
+        });
     return tensor;
   }
 }
