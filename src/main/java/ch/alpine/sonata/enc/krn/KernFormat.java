@@ -36,6 +36,7 @@ import ch.alpine.tensor.Rational;
 import ch.alpine.tensor.RealScalar;
 import ch.alpine.tensor.Scalar;
 import ch.alpine.tensor.Scalars;
+import ch.alpine.tensor.num.Boole;
 import sys.dat.UniqueValue;
 import sys.mat.IntRange;
 import sys.mat.IntegerMath;
@@ -133,8 +134,8 @@ public class KernFormat implements ImportScoreFormat, //
               if (tab.matches("\\*k\\[.*\\]")) { // key is encoded for instance as f#c#, or b-e-a-
                 int key = 0;
                 for (char myChar : tab.toCharArray()) {
-                  key += myChar == '#' ? 1 : 0;
-                  key -= myChar == '-' ? 1 : 0;
+                  key += Boole.intValue(myChar == '#');
+                  key -= Boole.intValue(myChar == '-');
                 }
                 type.set(key);
               } else if (tab.matches("\\*M\\d+/\\d+")) { // measure
