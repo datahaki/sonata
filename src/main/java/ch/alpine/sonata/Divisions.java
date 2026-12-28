@@ -66,7 +66,7 @@ public enum Divisions {
     try {
       return best(quarter, measure, Ratio.of(Scalars.fromString(ratio)));
     } catch (Exception exception) {
-      System.out.println("q=" + quarter + " m=" + measure + " ratio=" + ratio);
+      IO.println("q=" + quarter + " m=" + measure + " ratio=" + ratio);
       exception.printStackTrace();
     }
     return Division.FALLBACK;
@@ -77,7 +77,7 @@ public enum Divisions {
       List<Division> list = Divisions.forMeter(quarter, measure, ratio);
       return list.get(list.size() - 1);
     } catch (Exception exception) {
-      System.out.println("q=" + quarter + " m=" + measure + " ratio=" + ratio);
+      IO.println("q=" + quarter + " m=" + measure + " ratio=" + ratio);
       exception.printStackTrace();
     }
     return Division.FALLBACK;

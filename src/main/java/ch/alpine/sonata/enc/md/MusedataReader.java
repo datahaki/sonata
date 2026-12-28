@@ -82,12 +82,12 @@ public class MusedataReader implements ImportScoreFormat, //
                       scoreBuffer.put(note, string.charAt(8) == '-', ticks, voice);
                       score.appendText(ticks, "tie miss", true);
                     } catch (Exception myException2) {
-                      System.out.println("problem in line=" + line_count + " " + string + " " + exception.getMessage());
+                      IO.println("problem in line=" + line_count + " " + string + " " + exception.getMessage());
                       throw new RuntimeException(exception.getMessage());
                     }
                   }
                 else {
-                  System.out.println("problem in line=" + line_count + " " + string + " not free!");
+                  IO.println("problem in line=" + line_count + " " + string + " not free!");
                   throw new RuntimeException("note overlap in voice=" + voice);
                 }
                 try {
@@ -96,11 +96,11 @@ public class MusedataReader implements ImportScoreFormat, //
                     scoreBuffer.getVoice(voice).shake.put(ticks, ornament);
                 } catch (Exception exception) {
                   if (print_flag) {
-                    System.out.println(file);
-                    System.out.println(score.title);
+                    IO.println(file);
+                    IO.println(score.title);
                     print_flag = false;
                   }
-                  System.out.println(string + " [" + exception.getMessage() + "][len=" + string.length() + " / in=" + (line_count + 1) + "]");
+                  IO.println(string + " [" + exception.getMessage() + "][len=" + string.length() + " / in=" + (line_count + 1) + "]");
                 }
                 // ---
                 ticks += MusedataMeta.getTicks(string);
@@ -128,9 +128,9 @@ public class MusedataReader implements ImportScoreFormat, //
               }
             }
             if (!valid)
-              System.out.println(file + String.format(" [%4d] ", line_count) + string);
+              IO.println(file + String.format(" [%4d] ", line_count) + string);
           } else
-            System.out.println(" " + string);
+            IO.println(" " + string);
         } else {
           if (string.startsWith("$")) {
             launched = true;

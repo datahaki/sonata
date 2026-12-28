@@ -148,7 +148,7 @@ public class LilypondScore {
     // the use of keymode is discouraged so we use major for everything. for example:
     // instead of telling lilypond a \minor, we simply use c \major
     final String key = LilypondTriads.of(QuintenZirkel.typeToDiatoneAlter(score.keySignature.type()));
-    System.out.println("score.staffPartition=" + score.staffPartition);
+    IO.println("score.staffPartition=" + score.staffPartition);
     for (List<Voice> myStaffRaw : StaffPartition.getStaffList(score)) {
       // TODO TPF ensure that myStaffRaw.is
       List<Voice> myStaffOrd = new LinkedList<>();

@@ -59,16 +59,16 @@ public class MidiProperties {
     if (manager.containsKey(key_division)) {
       if (score.division.getList().equals(manager.getListInteger(key_division, score.division.getList())))
         log("division list redundant");
-      // System.out.println(myScore.myDivision + " --> in ");
+      // IO.println(myScore.myDivision + " --> in ");
       score.division = new Division(manager.getListInteger(key_division, score.division.getList()));
-      // System.out.println(myScore.myDivision + " <-- out");
+      // IO.println(myScore.myDivision + " <-- out");
     }
     if (manager.containsKey(key_bpm))
       score.bpm = SI.PER_MINUTE.equipWithUnit(manager.getFloat(key_bpm, SI.PER_MINUTE.floatValue(score.bpm)));
   }
 
   private void log(String string) {
-    System.out.println(file + " " + string);
+    IO.println(file + " " + string);
   }
 
   /** only call for midi file export

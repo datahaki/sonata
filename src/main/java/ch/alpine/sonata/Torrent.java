@@ -66,7 +66,7 @@ public class Torrent extends Melody {
       ticks += note.ticks();
       ++index;
     }
-    System.out.println("ticks " + ticks() + " (requested from " + beg + ")");
+    IO.println("ticks " + ticks() + " (requested from " + beg + ")");
     throw new RuntimeException("subtorrent empty");
   }
 }

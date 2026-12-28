@@ -46,14 +46,14 @@ public class Stage1Reader extends StageReader {
         stageHeader.quarter.set(Integer.parseInt(stringTokenizer.nextToken())); // quarter
         if (stringTokenizer.hasMoreTokens()) { // inserted manually into files, whenever divider != 0
           // for some mozart pieces these tokens still remain, since mozart is challenging...
-          // System.out.println(myFile + " obsolete division in: " + myString);
+          // IO.println(myFile + " obsolete division in: " + myString);
         }
       }
       {
         StringTokenizer stringTokenizer = new StringTokenizer(bufferedReader.readLine());
         stageHeader.meter.set(stringTokenizer.nextToken() + "/" + stringTokenizer.nextToken());
         if (!stageHeader.isConsistent_st1())
-          System.out.println(file + " inconsistent meter " + stageHeader.meter.orElseThrow());
+          IO.println(file + " inconsistent meter " + stageHeader.meter.orElseThrow());
       }
     }
     return stageHeader;
@@ -88,7 +88,7 @@ public class Stage1Reader extends StageReader {
           ++count;
           if (string.startsWith("END")) {
             if (ticks % measure != 0)
-              System.out.println("stage1" + " : out of sync in voice " + voice);
+              IO.println("stage1" + " : out of sync in voice " + voice);
             break;
           }
           boolean valid = false;
@@ -129,7 +129,7 @@ public class Stage1Reader extends StageReader {
                 scoreBuffer.put(note, tie, ticks * score.measure() / measure, voice + voice_offset);
                 // try {
                 // } catch (Exception m) {
-                // System.out.println(myFile + " " + myString + " problem [" + count + "]:");
+                // IO.println(myFile + " " + myString + " problem [" + count + "]:");
                 // myException.printStackTrace();
                 // break;
                 // }
@@ -139,9 +139,9 @@ public class Stage1Reader extends StageReader {
                 ticks_next = getTicks(string);
               ticks += ticks_next;
             } catch (Exception exception) {
-              System.out.println(myFile);
-              System.out.println("line " + count);
-              System.out.println(string);
+              IO.println(myFile);
+              IO.println("line " + count);
+              IO.println(string);
               throw exception;
             }
           }

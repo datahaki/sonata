@@ -49,8 +49,8 @@ public class JointDecomposition {
   }
 
   public void print() {
-    System.out.println(complete);
-    System.out.println(pitchAnte);
-    System.out.println(pitchPost);
+    IO.println(complete);
+    IO.println(pitchAnte);
+    IO.println(pitchPost);
   }
 }

@@ -24,6 +24,6 @@ class XmlDurationMapTest {
     xmlDurationMap.printout();
     // ---
     for (Entry<Integer, XmlSize> entry : xmlDurationMap.getPartials().entrySet())
-      System.out.println(entry.getKey() + " " + entry.getValue().toLyString());
+      IO.println(entry.getKey() + " " + entry.getValue().toLyString());
   }
 }

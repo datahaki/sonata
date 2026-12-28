@@ -73,7 +73,7 @@ public class XmlDurationMap {
   private void put(int ticks, XmlSize xmlSize) {
     if (map.get(ticks).containsKey(xmlSize.duration))
       System.err.println("collision");
-    // System.out.println(ticks + " " + xmlSize.duration + " " + xmlSize);
+    // IO.println(ticks + " " + xmlSize.duration + " " + xmlSize);
     map.get(ticks).put(xmlSize.duration, xmlSize);
   }
 
@@ -96,9 +96,9 @@ public class XmlDurationMap {
     while (0 != duration) {
       Entry<Integer, XmlSize> entry = map.get(division.modMeasure(ticks)).lowerEntry(duration + 1);
       if (entry == null) {
-        System.out.println("division " + division);
-        System.out.println("ticks    " + ticks);
-        System.out.println("duration " + duration);
+        IO.println("division " + division);
+        IO.println("ticks    " + ticks);
+        IO.println("duration " + duration);
         duration = 0;
         break;
       }
@@ -149,6 +149,6 @@ public class XmlDurationMap {
 
   public void printout() {
     for (Entry<Integer, NavigableMap<Integer, XmlSize>> entry : new TreeMap<>(map).entrySet())
-      System.out.println(String.format("%03d @=%d -> %s", entry.getKey(), grad[entry.getKey()], entry.getValue().keySet().toString()));
+      IO.println(String.format("%03d @=%d -> %s", entry.getKey(), grad[entry.getKey()], entry.getValue().keySet().toString()));
   }
 }

@@ -49,11 +49,11 @@ public class ScoreArray implements Comparable<ScoreArray> {
       for (int voice : IntRange.positive(voices()))
         System.arraycopy(myPitch[voice], beg, scoreArray.myPitch[voice], 0, numel);
     } catch (Exception exception) {
-      System.out.println("-----------------------");
-      System.out.println("beg,end: " + beg + " " + end);
-      System.out.println("avail v=" + myPitch.length + " t=" + myPitch[0].length);
-      System.out.println("width " + width);
-      System.out.println("numel " + numel);
+      IO.println("-----------------------");
+      IO.println("beg,end: " + beg + " " + end);
+      IO.println("avail v=" + myPitch.length + " t=" + myPitch[0].length);
+      IO.println("width " + width);
+      IO.println("numel " + numel);
       exception.printStackTrace();
     }
     return scoreArray;
@@ -309,7 +309,7 @@ public class ScoreArray implements Comparable<ScoreArray> {
       stringBuilder.append(String.format("v=%d  ", voice));
       // myStringBuffer.append(String.format("v=%d%8s ", c0, clef[c0]));
       for (int ticks = 0; ticks < ticks_total; ++ticks) {
-        // System.out.println(myInteger[c0][c1] + " " + myBoolean[c0][c1]);
+        // IO.println(myInteger[c0][c1] + " " + myBoolean[c0][c1]);
         stringBuilder.append(myPitch[voice][ticks] == null ? "[  " : String.format("%3d", myPitch[voice][ticks].pitch()));
         stringBuilder.append(myPitch[voice][ticks] == null ? "] " : (myPitch[voice][ticks].isHits() ? ". " : "  "));
       }

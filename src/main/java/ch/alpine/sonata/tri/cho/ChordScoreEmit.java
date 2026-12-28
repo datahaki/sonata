@@ -171,10 +171,10 @@ public class ChordScoreEmit {
   // if (myHeptaPrev != null) {
   // Set<Natur> mySet = new HashSet<>(myHepta.getNaturMap().keySet());
   // mySet.removeAll(myHeptaPrev.getNaturMap().keySet());
-  // System.out.println(mySet);
+  // IO.println(mySet);
   // naturMap.get(ticks).addAll(mySet);
   // }
-  // System.out.println(myHepta);
+  // IO.println(myHepta);
   // myHeptaPrev = myHepta;
   // }
   // }

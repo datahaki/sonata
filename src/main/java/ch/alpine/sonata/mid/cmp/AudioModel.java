@@ -143,10 +143,10 @@ public class AudioModel {
       final int mark = Math.max(1, playScore.division.maxDepth - swingDepth);
       final int mod = playScore.division.valueAtSafe(mark); // min length!
       final int range = playScore.division.valueAtSafe(mark - 1); // min length!
-      // System.out.println("div : " + myScore.myDivision);
-      // System.out.println("mark : " + mark);
-      // System.out.println("mod : " + mod);
-      // System.out.println("range: " + range);
+      // IO.println("div : " + myScore.myDivision);
+      // IO.println("mark : " + mark);
+      // IO.println("mod : " + mod);
+      // IO.println("range: " + range);
       SwingHelper swingHelper = new SwingHelper(mod, range);
       for (int voice : IntRange.positive(voices))
         for (NoteEntry noteEntry : noteLists.get(voice)) {
@@ -203,7 +203,7 @@ public class AudioModel {
     // IntRanges<IntRange> fermatas = new IntRanges<>();
     {
       // BEGIN: install ornaments
-      // System.out.println(" ---------------- install ornaments");
+      // IO.println(" ---------------- install ornaments");
       {
         for (int voice : IntRange.positive(voices)) {
           Map<Integer, Torrent> map = playScore.voices.get(voice).navigableMap;
@@ -315,7 +315,7 @@ public class AudioModel {
       }
       // FIXME TPF disabled because problems at end of score
       // final NavigableMap<Integer, Scalar> tempoMap = new TreeMap<>();
-      // // System.out.println(myPlayScore.myDivision);
+      // // IO.println(myPlayScore.myDivision);
       // {
       // int ticks = newAudioFirst;
       // Scalar prev = playScore.bpm;
@@ -331,7 +331,7 @@ public class AudioModel {
       // }
       // // if (ritardandoMeasures != 0 || ritardandoReduction != 0 || limp != 0)
       // if (!fermataFraction.equals(Rational.ONE)) {
-      // // System.out.println("---");
+      // // IO.println("---");
       // // IntRanges<IntRange> fermatas = new IntRanges<>(); // TODO TPF take from getPlayScore function
       // fermatas.intersect(newAudioFirst, newAudioStops);
       // // fermatas.print();
@@ -345,11 +345,11 @@ public class AudioModel {
       // // myTempoMap.entrySet().stream().forEach(System.out::println);
       // }
       // midiSequence.setExtraTempo(tempoMap);
-      // System.out.println("---");
+      // IO.println("---");
       // myNavigableMap.entrySet().forEach(System.out::println);
-      // System.out.println("MAPSIZE " + myNavigableMap.size());
+      // IO.println("MAPSIZE " + myNavigableMap.size());
       // if (myNavigableMap.isEmpty())
-      // System.out.println("map is empty");
+      // IO.println("map is empty");
     }
     // END: ritardando
     return midiSequence;

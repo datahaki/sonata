@@ -75,7 +75,7 @@ public enum Stylist {
     while (fac * 2 * 4 * score.quarter < score.measure())
       fac *= 2;
     if (1 < fac) {
-      // System.out.println("reasonableMeter " + myScore.title + " " + fac);
+      // IO.println("reasonableMeter " + myScore.title + " " + fac);
       score.quarter *= fac;
       score.process.append("/quarter*=" + fac);
     }

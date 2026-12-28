@@ -5,6 +5,6 @@ enum DynamicDemo {
   ;
   static void main() {
     for (Dynamic d : Dynamic.values())
-      System.out.println(d + "\t" + d.velocity);
+      IO.println(d + "\t" + d.velocity);
   }
 }

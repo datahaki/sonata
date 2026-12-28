@@ -57,16 +57,16 @@ public class Stage2Reader extends StageReader {
                   // molto something, a 4., etc., also during piece
                   break;
                 case 'd':
-                  System.out.println(file + " obsolete: " + token);
+                  IO.println(file + " obsolete: " + token);
                   break;
                 }
               }
             } catch (Exception exception) {
-              System.out.println(file);
+              IO.println(file);
               if (1 < header_count) {
-                System.out.println("multiple headers in one file " + header_count);
-                System.out.println("previous quarter= " + stageHeader.quarter.orElseThrow() + "   meter= " + stageHeader.meter.orElseThrow());
-                System.out.println(string);
+                IO.println("multiple headers in one file " + header_count);
+                IO.println("previous quarter= " + stageHeader.quarter.orElseThrow() + "   meter= " + stageHeader.meter.orElseThrow());
+                IO.println(string);
               }
               throw exception;
             }
@@ -110,14 +110,14 @@ public class Stage2Reader extends StageReader {
           if (myLaunched) { // has parsed header line
             // if (myString.startsWith("$"))
             // if (0 < myString.indexOf(" K:") || 0 < myString.indexOf(" Q:") || 0 < myString.indexOf("T:"))
-            // System.out.println(myString); // the definition of key and quarter should not occur after init
+            // IO.println(myString); // the definition of key and quarter should not occur after init
             if (!myComment) { // between & ... &, or &1 ... &1
               boolean valid = false;
               if (string.startsWith("back")) {
                 // in Stage 2 "back" does not need to point back to the measure beginning
                 valid = true;
                 ticks_sink = ticks;
-                // System.out.println("back " + getTicks(myString) + " at " + ticks_sink + " v=" + voice_offset);
+                // IO.println("back " + getTicks(myString) + " at " + ticks_sink + " v=" + voice_offset);
                 ticks -= MusedataMeta.getTicks(string);
                 ++voice_offset;
                 // voice_offset_max = Math.max(voice_offset_max, voice_offset);
@@ -133,7 +133,7 @@ public class Stage2Reader extends StageReader {
                 }
                 entries.add((ticks * score.measure() / measure) % score.measure());
                 if (entries_fuse && 1 < entries.size()) {
-                  System.out.println("entries " + file + " line " + line_count + " " + string + " " + entries);
+                  IO.println("entries " + file + " line " + line_count + " " + string + " " + entries);
                   entries_fuse = false;
                 }
               }
@@ -147,7 +147,7 @@ public class Stage2Reader extends StageReader {
                   int token_count = Integer.parseInt(string.substring(1, 2));
                   if (16 < string.length()) {
                     final int ticks_now = (ticks + (fbass_forward == null ? 0 : fbass_forward)) * score.measure() / measure;
-                    // System.out.println(myString);
+                    // IO.println(myString);
                     final String myFigures = string.substring(16);
                     FiguredBass myFiguredBass = new FiguredBass();
                     StringTokenizer myStringTokenizer = new StringTokenizer(myFigures);
@@ -170,7 +170,7 @@ public class Stage2Reader extends StageReader {
                       else { //
                         // cannot be parsed
                         score.appendText(ticks_now, myToken, true);
-                        System.out.println(String.format("%4d %4d |%s|", line_count, ticks, string));
+                        IO.println(String.format("%4d %4d |%s|", line_count, ticks, string));
                       }
                       --token_count;
                     }
@@ -178,7 +178,7 @@ public class Stage2Reader extends StageReader {
                     scoreBuffer.fbass(myScoreEntry, myFiguredBass);
                   }
                   if (token_count != 0) {
-                    System.out.println("figure count invalid: " + string);
+                    IO.println("figure count invalid: " + string);
                   }
                   {
                     final int length = string.length();
@@ -217,9 +217,9 @@ public class Stage2Reader extends StageReader {
                 final ScoreEntry scoreEntry = new ScoreEntry(ticks_now, voice + voice_offset);
                 try {
                   // if (0 < voice_offset)
-                  // System.out.println(myNote);
+                  // IO.println(myNote);
                   scoreBuffer.put(note, string.charAt(8) == '-', ticks_now, voice + voice_offset);
-                  // System.out.println(String.format("%4d %s", ticks_now, myNote.toString()));
+                  // IO.println(String.format("%4d %s", ticks_now, myNote.toString()));
                 } catch (Exception exception) {
                   scoreBuffer.untie(voice + voice_offset);
                   scoreBuffer.put(note, string.charAt(8) == '-', ticks_now, voice + voice_offset);
@@ -229,10 +229,10 @@ public class Stage2Reader extends StageReader {
                   scoreBuffer.press(scoreEntry, Stage2Dynamics.getFromLine(string));
                 } catch (Exception exception) {
                   if (print_flag) {
-                    System.out.println(file);
+                    IO.println(file);
                     print_flag = false;
                   }
-                  System.out.println(string + " [" + exception.getMessage() + "][len=" + string.length() + " / in=" + (line_count + 1) + "]");
+                  IO.println(string + " [" + exception.getMessage() + "][len=" + string.length() + " / in=" + (line_count + 1) + "]");
                 }
                 try {
                   if (43 < string.length())
@@ -242,19 +242,19 @@ public class Stage2Reader extends StageReader {
                   if (!string.startsWith(" "))
                     ticks_next = MusedataMeta.getTicks(string);
                   else if (MusedataMeta.getTicks(string) != ticks_next)
-                    System.out.println("ticks of note in chord not unique");
+                    IO.println("ticks of note in chord not unique");
                   ticks += ticks_next;
                 } catch (Exception exception) {
                   if (print_flag) {
-                    System.out.println(file);
+                    IO.println(file);
                     print_flag = false;
                   }
-                  System.out.println(String.format(" [%4d] +vo=%d %s %s", line_count, voice_offset, string, exception.getMessage()));
+                  IO.println(String.format(" [%4d] +vo=%d %s %s", line_count, voice_offset, string, exception.getMessage()));
                   throw exception;
                 }
               }
               if (ticks == ticks_sink) {
-                // System.out.println(" \\-u " + ticks);
+                // IO.println(" \\-u " + ticks);
                 ticks_sink = -1;
                 --voice_offset;
               }
@@ -283,7 +283,7 @@ public class Stage2Reader extends StageReader {
     }
     score.voices.addAll(scoreBuffer.getVoices()); // add all voices
     if (entries.size() != 1)
-      System.out.println("too many measures " + entries + " " + score.measure());
+      IO.println("too many measures " + entries + " " + score.measure());
     else {
       if (entries.first() != 0)
         Timeshift.by(score, score.measure() - entries.first());

@@ -31,7 +31,7 @@ public class Manager {
       try {
         if (!Files.isRegularFile(path)) {
           Files.createFile(path);
-          System.out.println("created " + path);
+          IO.println("created " + path);
         }
         try (BufferedReader bufferedReader = Files.newBufferedReader(path, CHARSET)) {
           properties.load(bufferedReader);

@@ -45,7 +45,7 @@ public final class ChordTranslator {
     for (Entry<String, String> entry : map.entrySet()) {
       String myL = entry.getKey();
       String myR = entry.getValue();
-      System.out.println(myL + "\t-> " + myR + (myL.equals(myR) ? "\tid" : ""));
+      IO.println(myL + "\t-> " + myR + (myL.equals(myR) ? "\tid" : ""));
     }
   }
 }

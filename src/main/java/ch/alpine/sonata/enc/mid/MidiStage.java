@@ -103,7 +103,7 @@ public class MidiStage {
         switch (data[0] & 0xf0) {
         case ShortMessage.PROGRAM_CHANGE: {
           channelToInst.put(data[0] & 0xf, EnumValue.fromOrdinal(MidiInstrument.class, data[1] & 0xff));
-          System.out.println(channelToInst);
+          IO.println(channelToInst);
           break;
         }
         case ShortMessage.NOTE_ON:
@@ -171,7 +171,7 @@ public class MidiStage {
     // for (Entry<Long, String> myEntry : text.entrySet())
     // myScore.text.put(getTicks(myEntry.getKey()), myEntry.getValue());
     int index = 0;
-    // System.out.println("USE = "+channelToInst);
+    // IO.println("USE = "+channelToInst);
     for (Voice voice : score.voices) {
       if (channelToInst.containsKey(index))
         voice.midiInstrument = channelToInst.get(index);

@@ -71,7 +71,7 @@ public class Repertoire {
   public void print() {
     for (Entry<ScoreEntry, Torrent> entry : navigableMap.entrySet()) {
       Torrent torrent = entry.getValue();
-      System.out.println(entry.getKey() + " #" + torrent.attributes.getIndex() + " " + torrent.list);
+      IO.println(entry.getKey() + " #" + torrent.attributes.getIndex() + " " + torrent.list);
     }
   }
 

@@ -121,7 +121,7 @@ public class NativeReader {
         if (key.startsWith("Hepta@")) {
           // Hepta myHepta = Hepta.from(value);
           // if (myHepta == null)
-          // System.out.println("cannot parse to hepta: " + value);
+          // IO.println("cannot parse to hepta: " + value);
           // else
           // score.hepta.put(Integer.parseInt(key.substring(6)), myHepta);
         } else //

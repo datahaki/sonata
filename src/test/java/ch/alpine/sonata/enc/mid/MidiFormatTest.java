@@ -44,7 +44,7 @@ class MidiFormatTest {
       midiListing.exportToHtml(HomeDirectory.Downloads.resolve("bwv1014_2.html"));
     }
     Score score = ScoreIO.read(midiFile);
-    // System.out.println(midiFile);
+    // IO.println(midiFile);
     _checkBwv1014_2(score); // might fail if metronome is added
   }
 }

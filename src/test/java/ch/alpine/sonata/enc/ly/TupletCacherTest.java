@@ -14,7 +14,7 @@ class TupletCacherTest {
   @Test
   void test() {
     Score score = ScoreIO.read(Unprotect.resourcePath("io/nvm/bwv1017_3.nvm"));
-    // System.out.println(score.quarter);
+    // IO.println(score.quarter);
     Path file = HomeDirectory.Music.resolve("test.pdf");
     ScoreIO.write(file, score);
   }

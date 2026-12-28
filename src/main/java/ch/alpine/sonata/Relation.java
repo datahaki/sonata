@@ -218,7 +218,7 @@ public class Relation implements Comparable<Relation> {
   // if (p0 != null && p1 != null && p0 != p1)
   // return p0 - p1;
   // // 6 HOLD and 6 JUMP 0
-  // // System.out.println(toString()+" and "+myRelation);
+  // // IO.println(toString()+" and "+myRelation);
   // // return myLink.compareTo(myRelation.myLink);
   // return compareToOld(myRelation);
   // }

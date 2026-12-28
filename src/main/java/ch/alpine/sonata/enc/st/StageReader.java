@@ -52,7 +52,7 @@ public abstract class StageReader implements ImportScoreFormat, //
       headers.put(myFile, stageHeader);
     }
     if (setType.size() != 1)
-      System.out.println(directory.getFileName() + " tonics " + setType);
+      IO.println(directory.getFileName() + " tonics " + setType);
     score.keySignature = KeySignature.fromType(setType.first());
     int measure = IntegerMath.lcm(setMeasure); // this ... is ... Stanford!
     score.quarter = IntegerMath.lcm(setQuarter);

@@ -132,7 +132,7 @@ public class MidiLive {
     byteBuffer.put((byte) ((value >> 7) & 0x7f));
     byteBuffer.put((byte) (value & 0x7f));
     byteBuffer.put((byte) 0xf7); // EOX
-    // System.out.println("sending " + FriendlyFormat.hexString(myByte, 0, myByte.length, " %02x"));
+    // IO.println("sending " + FriendlyFormat.hexString(myByte, 0, myByte.length, " %02x"));
     try {
       // Receiver myReceiver = MidiOut.instance.getReceiver();
       midiPut.sendMessage(new SysexMessage(data, data.length), REALTIME);

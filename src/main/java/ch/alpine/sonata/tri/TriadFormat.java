@@ -19,7 +19,7 @@ public abstract class TriadFormat implements Serializable {
    * @return string expression of triad */
   public final String format(Triad triad) {
     // if (!myLabels.containsKey(myTriad)) {
-    // System.out.println(myTriad + " fail");
+    // IO.println(myTriad + " fail");
     // printTable();
     // }
     if (!labels.containsKey(triad))
@@ -57,6 +57,6 @@ public abstract class TriadFormat implements Serializable {
 
   public void printTable() {
     for (Entry<Triad, String> entry : labels.entrySet())
-      System.out.println(entry.getKey() + "\t" + entry.getValue());
+      IO.println(entry.getKey() + "\t" + entry.getValue());
   }
 }

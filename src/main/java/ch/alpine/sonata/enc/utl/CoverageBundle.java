@@ -89,7 +89,7 @@ public class CoverageBundle implements Serializable {
         if (scoreChords.map.containsKey(chord)) {
           scoreChords.map.get(chord).navigableMap.put(ticks, count);
         } else {
-          System.out.println("chord not in map: " + chord);
+          IO.println("chord not in map: " + chord);
           break;
         }
         ticks = triadMap.higherKey(count - 1);

@@ -22,7 +22,7 @@ public enum ScoreArrays {
     for (Voice voice : voices)
       ticks_test = Math.max(ticks_test, voice.ticks());
     if (ticks < ticks_test)
-      System.out.println("warning in score array");
+      IO.println("warning in score array");
     ScoreArray scoreArray = new ScoreArray(voices.size(), ticks);
     int _voice = 0;
     for (Voice voice : voices) {

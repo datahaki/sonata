@@ -70,7 +70,7 @@ public enum XmlMeta {
     case SUBBASS:
       return "<clef><sign>F</sign><line>5</line></clef>";
     default:
-      System.out.println(clef + " is not supported yet");
+      IO.println(clef + " is not supported yet");
     }
     return "";
   }

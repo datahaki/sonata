@@ -133,7 +133,7 @@ public class Score extends VoiceScore {
       int voice = scoreEntry.voice();
       Voice myVoice = voices.get(voice);
       Torrent torrent = new Torrent();
-      // System.out.println(""+myVoice.motif);
+      // IO.println(""+myVoice.motif);
       int numel = myVoice.motif.get(ticks);
       for (@SuppressWarnings("unused")
       int __ : IntRange.positive(numel)) {

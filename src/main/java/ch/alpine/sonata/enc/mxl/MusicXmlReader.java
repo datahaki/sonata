@@ -106,7 +106,7 @@ public class MusicXmlReader extends XmlReader {
     NavigableMap<Integer, String> myWords = new TreeMap<>(myScore.text);
     myScore.text.clear();
     // ---
-    // System.out.println(myQuarters);
+    // IO.println(myQuarters);
     myScore.quarter = IntegerMath.lcm(quarters);
     myScore.keySignature = keySignatures.firstEntry().getValue();
     // ---
@@ -128,7 +128,7 @@ public class MusicXmlReader extends XmlReader {
     }
     // TODO TPF not sure if correct
     myScore.staffPartition = Tensors.vectorInt(scoreBuffers.stream().mapToInt(s -> s.voices()).toArray()).toString();
-    // System.out.println("myScore.staffPartition = " + myScore.staffPartition);
+    // IO.println("myScore.staffPartition = " + myScore.staffPartition);
     // ---
     Iterator<Integer> myQuarterIterator = quarters.iterator();
     Iterator<BarLine> myMeasureIterator = barLines.iterator();
@@ -146,9 +146,9 @@ public class MusicXmlReader extends XmlReader {
         Stylist.assignBestClef(voice, Clef.piano_sheet);
         // if (!myClefs.isEmpty())
         // myVoice.myClef = myClefs.get(Math.min(myScore.voices(), myClefs.size() - 1));
-        // System.out.println("part_delay: " + part_delay);
+        // IO.println("part_delay: " + part_delay);
         Timeshift.by(voice, part_delay);
-        // System.out.println("part_stretch: " + part_stretch);
+        // IO.println("part_stretch: " + part_stretch);
         Timescale.stretchNotes(voice, part_stretch);
         myScore.voices.add(voice);
       }
@@ -193,14 +193,14 @@ public class MusicXmlReader extends XmlReader {
           myTimescalePacker.pack();
         else {
           if (!Metric.quartersList.contains(myScore.quarter)) {
-            System.out.println("quarter no good: " + myScore.quarter);
-            System.out.println("pack fail, " + myTimescalePacker.gcd + ": " + myTimescalePacker.ticks + " reason " + myTimescalePacker.myString);
+            IO.println("quarter no good: " + myScore.quarter);
+            IO.println("pack fail, " + myTimescalePacker.gcd + ": " + myTimescalePacker.ticks + " reason " + myTimescalePacker.myString);
           }
         }
         Ratio ratio = ratios.lowerEntry(beg + 1).getValue();
         final int measure = Scalars.intValueExact(ratio.toFraction().multiply(RealScalar.of(4 * myMvt.quarter)));
         if (!Metric.measuresList.contains(measure))
-          System.out.println("measure no good: " + measure);
+          IO.println("measure no good: " + measure);
         myMvt.division = Divisions.best(myMvt.quarter, measure, ratio);
         Stylist.defaultStyle(myMvt);
         if (!myMvt.voices.isEmpty())
@@ -247,7 +247,7 @@ public class MusicXmlReader extends XmlReader {
 
   @Override
   public void pushpop(String token, String group) {
-    // System.out.println("pushPop " + myToken + " " + myGroup);
+    // IO.println("pushPop " + myToken + " " + myGroup);
     if (Objects.nonNull(xmlNote)) {
       // BEGIN: for <note>
       if (token.equals("chord"))
@@ -285,7 +285,7 @@ public class MusicXmlReader extends XmlReader {
           myTempo.set(SI.PER_MINUTE.equipWithUnit(Scalars.fromString(string)));
         } catch (Exception exception) {
           myScore.appendText(ticks, "tempo " + group.substring(beg, end), true);
-          // System.out.println("tempo: " + myException.getMessage());
+          // IO.println("tempo: " + myException.getMessage());
         }
       }
     } else if (peek().equals("dynamics"))
@@ -428,7 +428,7 @@ public class MusicXmlReader extends XmlReader {
   @Override
   public void string(String token, String string) throws Exception {
     if (Objects.nonNull(xmlNote)) {
-      // System.out.println(myToken+" ");
+      // IO.println(myToken+" ");
       if (token.equals("step"))
         xmlNote.step = Diatone.valueOf(string);
       else if (token.equals("alter"))
@@ -450,7 +450,7 @@ public class MusicXmlReader extends XmlReader {
           xmlNote.lyric_dash |= string.equals("begin") || string.equals("middle");
         }
       } else if (contains("time-modification")) {
-        // System.out.println("time-modification");
+        // IO.println("time-modification");
         if (token.equals("actual-notes"))
           xmlNote.xmlSize.ratio = xmlNote.xmlSize.ratio.divide(Scalars.fromString(string));
         else if (token.equals("normal-notes"))
@@ -459,7 +459,7 @@ public class MusicXmlReader extends XmlReader {
     } else { // outside of <note>
       if (contains("direction")) {
         if (token.equals("words")) {
-          // System.out.println("words " + myString);
+          // IO.println("words " + myString);
           myScore.appendText(ticks / quarter.orElseThrow(), string, true);
         }
       } else {
@@ -487,7 +487,7 @@ public class MusicXmlReader extends XmlReader {
         }
       } else //
       if (contains("attributes")) {
-        // System.out.println(peek());
+        // IO.println(peek());
         if (token.equals("divisions")) {
           quarter.set(Integer.parseInt(string));
         } else if (token.equals("fifths")) {
@@ -543,8 +543,8 @@ public class MusicXmlReader extends XmlReader {
   private static void addHeaderInfo(Collection<String> collection, String string) {
     string = string.trim();
     if (charPattern.matcher(string).find()) {
-      // System.out.println("add: " + myString);
-      // System.out.println(" xx " + FriendlyFormat.hexString(myString.getBytes(), 0, myString.length(), "%02x "));
+      // IO.println("add: " + myString);
+      // IO.println(" xx " + FriendlyFormat.hexString(myString.getBytes(), 0, myString.length(), "%02x "));
       collection.add(string);
     }
   }

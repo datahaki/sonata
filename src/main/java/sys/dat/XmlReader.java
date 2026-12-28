@@ -66,8 +66,8 @@ public abstract class XmlReader {
             String content = stringBuilder.toString().trim();
             if (!content.isEmpty())
               if (stack.isEmpty()) {
-                System.out.println("[" + index + "] " + lineBuilder);
-                System.out.println(content);
+                IO.println("[" + index + "] " + lineBuilder);
+                IO.println(content);
               } else {
                 String token = stack.pop();
                 try {

@@ -37,12 +37,12 @@ public class ChordLookup {
       // ---
       // TODO TPF add 2 notes if available
     }
-    // System.out.println("" + map.size());
+    // IO.println("" + map.size());
   }
 
   private void put(Set<Natur> set, Triad triad) {
     if (map.containsKey(set))
-      System.out.println("warning double " + set + " " + triad);
+      IO.println("warning double " + set + " " + triad);
     map.put(set, triad);
   }
 

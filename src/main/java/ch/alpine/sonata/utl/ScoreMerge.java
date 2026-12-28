@@ -54,7 +54,7 @@ public class ScoreMerge { // TODO TPF please document
           } else {
             if (pitch.pitch() != note.tone().pitch()) {
               // this is an important check, add fixme if commented out
-              System.out.println(toString());
+              IO.println(toString());
               throw new RuntimeException("pitch has changed: " + pitch + " != " + note.tone().pitch());
             }
             note.setTicks(note.ticks() + 1);
@@ -62,7 +62,7 @@ public class ScoreMerge { // TODO TPF please document
         } else {
           if (!myBoolean) {
             // this is an important check, add fixme if commented out
-            System.out.println(toString());
+            IO.println(toString());
             throw new RuntimeException("boolean should be true at (" + index + ", " + ticks + ")");
           }
           note = new Note(navigableMap.getTone(pitch.pitch()), 1);

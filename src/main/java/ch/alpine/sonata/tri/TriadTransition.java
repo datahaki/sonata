@@ -65,9 +65,9 @@ public class TriadTransition implements Serializable {
     // boolean v2 = isTransposed_v2(myTriadTransition);
     // if (v1 != v2) {
     // TriadFormat myTriadFormat = new ChromaticFormat(KeySignature.C, new ChromaticAscii());
-    // System.out.println(this.toString(myTriadFormat));
-    // System.out.println(myTriadTransition.toString(myTriadFormat));
-    // System.out.println("---" + v1 + " " + v2);
+    // IO.println(this.toString(myTriadFormat));
+    // IO.println(myTriadTransition.toString(myTriadFormat));
+    // IO.println("---" + v1 + " " + v2);
     // }
     // GlobalSwitch.assert_(v1 == v2);
     // return v1;

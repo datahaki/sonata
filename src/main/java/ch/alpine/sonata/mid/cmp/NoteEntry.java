@@ -17,7 +17,7 @@ class NoteEntry {
   public NoteEntry(int prev_ticks, Note prev_note, int next_ticks, Note next_note) {
     this.prev_ticks = prev_ticks;
     this.prev_note = prev_note;
-    // System.out.println(this.prev_myNote);
+    // IO.println(this.prev_myNote);
     this.next_ticks = next_ticks;
     this.next_note = next_note;
   }

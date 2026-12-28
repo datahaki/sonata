@@ -77,7 +77,7 @@ public class MusedataMeta {
     string = composeLyric(string);
     // ---
     if (0 <= string.indexOf('\\'))
-      System.out.println(MusedataMeta.class.getSimpleName() + "::format incomplete: " + string);
+      IO.println(MusedataMeta.class.getSimpleName() + "::format incomplete: " + string);
     return string.trim();
   }
 

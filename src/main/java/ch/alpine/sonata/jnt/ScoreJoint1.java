@@ -103,7 +103,7 @@ public class ScoreJoint1 extends ScoreJoint {
           } else { // [X] [X] => hold
             if (scoreArray.getPitchUnsafe(voice, ticks - 1).pitch() != scoreArray.getPitchUnsafe(voice, ticks).pitch()) {
               // TODO TPF java.lang.RuntimeException: collision at (1,18-19)
-              System.out.println(scoreArray + "\n");
+              IO.println(scoreArray + "\n");
               throw new RuntimeException("collision at (" + voice + "," + (ticks - 1) + "-" + ticks + ")");
             }
             list.add(Relation.hold(scoreArray.getPitchUnsafe(voice, ticks - 1).pitch()));

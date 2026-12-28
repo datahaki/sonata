@@ -22,7 +22,7 @@ public class BarLine {
       if (remain != 0) {
         if (strict)
           throw new RuntimeException(String.format("ticks=%d violate bar line mod1=%d measure=%d", ticks, bar1, getMeasure()));
-        // System.out.println("!!! advance " + remain + " m=" + measure);
+        // IO.println("!!! advance " + remain + " m=" + measure);
         ticks += remain;
       }
     }

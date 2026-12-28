@@ -129,6 +129,6 @@ class MidiScoreReader {
   void reportProblem(String string) {
     if (fatal)
       throw new RuntimeException(string);
-    System.out.println(string);
+    IO.println(string);
   }
 }

@@ -39,8 +39,8 @@ public enum Analysis {
             int lower = myNavigableSet.lower(ticks);
             Ornament myOrnament = myVoice.shake.remove(ticks);
             myVoice.shake.put(lower, myOrnament);
-            // System.out.println("voice " + voice + " shake off beat " + ticks + " " + myVoice.shake.get(ticks));
-            // System.out.println(myNavigableSet);
+            // IO.println("voice " + voice + " shake off beat " + ticks + " " + myVoice.shake.get(ticks));
+            // IO.println(myNavigableSet);
           }
         // Collections.indexOfSubList(source, target)
       }
@@ -51,20 +51,20 @@ public enum Analysis {
             // int lower = myNavigableSet.lower(ticks);
             // Ornament myOrnament = myVoice.shake.remove(ticks);
             // myVoice.shake.put(lower, myOrnament);
-            System.out.println("voice " + voice + " lyric off beat " + ticks + " " + myVoice.lyric.get(ticks));
-            System.out.println(myNavigableSet);
+            IO.println("voice " + voice + " lyric off beat " + ticks + " " + myVoice.lyric.get(ticks));
+            IO.println(myNavigableSet);
           }
       }
       // {
       // if (!myNavigableSet.containsAll(myVoice.press.keySet()))
-      // System.out.println("voice " + voice + " dynamics off beat ");
+      // IO.println("voice " + voice + " dynamics off beat ");
       // }
       // myBoolean &= mySet.containsAll(myVoice.shake.keySet());
       // myBoolean &= mySet.containsAll(myVoice.lyric.keySet());
       ++voice;
     }
     // if (!myBoolean)
-    // System.out.println("press or shake inconsistent in "+myScore.title);
+    // IO.println("press or shake inconsistent in "+myScore.title);
   }
 
   public static boolean isVoiceFlattened(Voice voice) {

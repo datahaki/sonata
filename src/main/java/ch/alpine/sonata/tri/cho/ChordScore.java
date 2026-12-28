@@ -39,7 +39,7 @@ public abstract class ChordScore {
   public void setPitchMean(int mean) {
     pitch_mean = Integers.clip(60 - 12, 60 + 12).applyAsInt(mean);
     if (pitch_mean != mean)
-      System.out.println("truncating pitch_mean from " + mean);
+      IO.println("truncating pitch_mean from " + mean);
   }
 
   public void initFromScore(Score score) {
@@ -71,7 +71,7 @@ public abstract class ChordScore {
       for (; _voice < voices.size(); ++_voice) { // find voice that can insert
         Voice voice = voices.get(_voice);
         int free = voice.freeAt(ticks);
-        // System.out.println(voice + " free@" + ticks + " " + free);
+        // IO.println(voice + " free@" + ticks + " " + free);
         if (duration <= free) {
           voice.navigableMap.put(ticks, torrent);
           myBoolean = true;
@@ -98,7 +98,7 @@ public abstract class ChordScore {
     final int vel = (int) Math.round(velocity);
     if (0 < vel) {
       final int rgb = 255 - 2 * vel;
-      // System.out.println("pitch=" + pitch);
+      // IO.println("pitch=" + pitch);
       Note note = new Note(myScore.keySignature.dodecatonicScale().getTone(pitch), ticks);
       Attributes attributes = new Attributes(rgb);
       attributes.velocity = vel;

@@ -71,7 +71,7 @@ public enum Duplicates {
         score.voices.remove(index);
       Collections.reverse(myList);
       score.process.append("/drop=" + Division.toPlainString(myList));
-      System.out.println("here");
+      IO.println("here");
     }
   }
 

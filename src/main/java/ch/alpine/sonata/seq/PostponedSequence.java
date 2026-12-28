@@ -55,7 +55,7 @@ public class PostponedSequence extends MidiSequence {
       for (Entry<Integer, Joint> entry : scoreJoint.navigableMap.entrySet()) {
         int ticks = entry.getKey();
         Joint joint = entry.getValue();
-        // System.out.println(ticks + " " + myJoint.myList);
+        // IO.println(ticks + " " + myJoint.myList);
         Set<Integer> hold = joint.getInteger0Set(Link.HOLD);
         Set<Integer> lift = new HashSet<>();
         lift.addAll(joint.getInteger0Set(Link.KILL));
@@ -99,11 +99,11 @@ public class PostponedSequence extends MidiSequence {
 
   @Override
   protected void play(int voice, int ticks, Torrent torrent) throws InvalidMidiDataException {
-    // System.out.println("voice"+voice+" ticks"+ticks);
+    // IO.println("voice"+voice+" ticks"+ticks);
     Track track = tracks.get(voice);
     int channel = simpleChannelMap.channel(voices.get(voice).midiInstrument); // between 0 ... 15
     int vel = torrent.attributes.velocity;
-    // System.out.println("vel "+vel);
+    // IO.println("vel "+vel);
     // Midi.clip7bit(torrent.attributes.velocity); // TODO TPF
     for (Note note : torrent) {
       int pitch = Midi.clip7bit(note.tone().pitch()); // + myScore.transpose valid range taken from MidiChannel.noteOn

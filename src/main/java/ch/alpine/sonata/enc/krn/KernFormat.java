@@ -99,7 +99,7 @@ public class KernFormat implements ImportScoreFormat, //
                 score.title = HtmlConversion.removeHtml(myString.substring(beg + 2));
             }
             if (myString.startsWith("!!!division")) // ??? by now this is obsolete
-              System.out.println(path + " obsolete !!!division");
+              IO.println(path + " obsolete !!!division");
             if (myString.startsWith("!!!removeDuplicates ")) {
               StringTokenizer myStringTokenizer = new StringTokenizer(myString);
               myStringTokenizer.nextToken();
@@ -234,7 +234,7 @@ public class KernFormat implements ImportScoreFormat, //
       count += Duplicates.removeDuplicateNotes(score, voice);
     if (0 < count) {
       score.process.append("/dropNotes=" + count);
-      System.out.println(count);
+      IO.println(count);
     }
     Duplicates.removeEmptyVoices(score);
     // ---

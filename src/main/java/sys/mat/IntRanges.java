@@ -97,17 +97,17 @@ public class IntRanges<T extends IntRange> implements Iterable<T> {
 
   public void print() {
     for (T type : navigableSet)
-      System.out.print(type);
-    System.out.println();
+      IO.print(type);
+    IO.println();
   }
 
   public static void demo1() {
     IntRanges<IntRange> myIntRanges = new IntRanges<>();
-    System.out.println(myIntRanges.isEmpty());
+    IO.println(myIntRanges.isEmpty());
     myIntRanges.union(new IntRange(-2, 10));
-    System.out.println(myIntRanges.isEmpty());
+    IO.println(myIntRanges.isEmpty());
     myIntRanges.intersect(15, 21);
-    System.out.println(myIntRanges.isEmpty());
+    IO.println(myIntRanges.isEmpty());
     myIntRanges.union(new IntRange(-2, 10));
     myIntRanges.union(new IntRange(20, 25));
     myIntRanges.union(new IntRange(11, 20));
@@ -115,6 +115,6 @@ public class IntRanges<T extends IntRange> implements Iterable<T> {
     myIntRanges.intersect(4, 16);
     myIntRanges.print();
     for (int myInt : myIntRanges.toIntList())
-      System.out.println(myInt);
+      IO.println(myInt);
   }
 }

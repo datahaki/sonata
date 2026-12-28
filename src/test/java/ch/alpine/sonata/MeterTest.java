@@ -10,7 +10,7 @@ import org.junit.jupiter.api.Test;
 
 class MeterTest {
   private static void dividerTest(Division myDivision) {
-    System.out.println(myDivision + " " + Meter.divider(myDivision.getFactorList()));
+    IO.println(myDivision + " " + Meter.divider(myDivision.getFactorList()));
   }
 
   @Test
@@ -25,10 +25,10 @@ class MeterTest {
   // ---
   private static boolean match(int quarter, Division myDivision, Meter myMeter2) {
     Meter myMeter = Meter.of(quarter, myDivision);
-    // System.out.println(myMeter);
+    // IO.println(myMeter);
     boolean myBoolean = myMeter.equals(myMeter2);
     if (!myBoolean) {
-      System.out.println(myDivision + " , q=" + quarter + " == " + myMeter + " !=  " + myMeter2);
+      IO.println(myDivision + " , q=" + quarter + " == " + myMeter + " !=  " + myMeter2);
     }
     return myBoolean;
   }

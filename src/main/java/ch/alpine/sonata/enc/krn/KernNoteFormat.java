@@ -22,7 +22,7 @@ class KernNoteFormat implements NoteFormat {
 
   @Override
   public Note parseNote(String string) {
-    // System.out.println("PARSE: " + string);
+    // IO.println("PARSE: " + string);
     return new Note(parseTone(string), getTicks(string, basis));
   }
 
